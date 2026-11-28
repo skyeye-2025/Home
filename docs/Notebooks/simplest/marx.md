@@ -66,7 +66,7 @@
 
 原因与结果是相互区别的，原因与结果是相互依存和相互转化的。
 
-![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141318652.png)
+![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141318652.png){: loading=lazy width=922 height=398 }
 
 ## 第二章 实践与认识及其发展规律
 
@@ -127,7 +127,7 @@
 
 认识过程不是完成一次从实践到认识再从认识到实践就结束，而是经过多次反复的。（螺旋上升）
 
-![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141318405.png)
+![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141318405.png){: loading=lazy width=895 height=833 }
 
 ### 第二节 真理与价值
 
@@ -325,7 +325,7 @@
 
 文化是推动社会发展的重要力量，为社会发展提供思想指引、精神动力、凝聚力量。
 
-![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141318264.png)
+![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141318264.png){: loading=lazy width=1184 height=710 }
 
 ### 第三节 人民群众在历史发展中的作用
 
@@ -471,7 +471,7 @@ W(商品价值)=c(不变资本)+v(可变成本)+m(剩余价值)
 
 资本循环是资本从一种形式出发，经过一系列形式的变化，又回到原来出发点的运动。资本循环包括购买阶段、生产阶段和售卖阶段。持续的资本循环称为资本周转。
 
-![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141319808.png)
+![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141319808.png){: loading=lazy width=831 height=319 }
 
 社会生产是连续不断地进行的，这种连续不断重复的生产就是再生产。社会再生产的核心问题是社会总产品的实现问题，即社会总产品的价值补偿和实物补偿问题。
 
@@ -503,7 +503,7 @@ W(商品价值)=c(不变资本)+v(可变成本)+m(剩余价值)
 
 资本主义意识形态有进步意义，推动了历史前进，但仍然具有阶级压迫的局限性。
 
-![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202601061712345.png)
+![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202601061712345.png){: loading=lazy width=591 height=899 }
 
 ## 第五章 资本主义的发展及其趋势
 

@@ -14,11 +14,11 @@
 
 #### 符号
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/20250930153451.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/20250930153451.png){: loading=lazy width=986 height=299 }
 
 相量是用来表示正弦量的复数。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509301535068.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509301535068.png){: loading=lazy width=864 height=613 }
 
 在正弦交流中需要选参考方向和时间起点，对于所有部分的时间起点都得是同一个
 
@@ -44,7 +44,7 @@ $\dot I=I\angle \varphi A\iff i(t)=\sqrt 2 I\sin(\omega t+\varphi)A$
 
 通常把一个正弦量从负到正经过零点的时候作为时间零点，则这个正弦量的初相角就是0，把这个正弦量称为参考正弦量，把这个正弦量对应的相量称为参考相量，显然这个相量最开始在x轴上
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510101104832.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510101104832.png){: loading=lazy width=1080 height=712 }
 
 所以你在加两个i的时候可以把它们的相量求和再写出来这个新相量对应的i，这要用计算器求角度那些什么的，考试时必须带计算器。
 
@@ -76,7 +76,7 @@ $$
 
 实际电感可以看成电感和电阻的串联，实际电容可以看成电容和电阻的并联。
 
-![b2cc4c1b1bf48b919c0875981d957da.jpg](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510191612346.jpg)
+![b2cc4c1b1bf48b919c0875981d957da.jpg](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510191612346.jpg){: loading=lazy width=1990 height=1279 }
 
 电感和电阻串联后，电压比电流超前一个锐角。电阻和电容并联后，电流超前电压一个锐角。
 
@@ -101,13 +101,13 @@ $$
 
 阻抗的运算规则和电阻的完全一样，导纳的运算规则和电纳完全一样
 
-![b01ce4ab56ea0543b6e2ef9a42cefc5.jpg](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510191659681.jpg)
+![b01ce4ab56ea0543b6e2ef9a42cefc5.jpg](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510191659681.jpg){: loading=lazy width=3000 height=2379 }
 
 可以看到一旦涉及了串联，还是得先用阻抗算再变成导纳，所以还是以阻抗计算为主。需要用到导纳的也就多于两个并联时可以用导纳加一加。
 
 另外涉及到分流和分压的，阻抗和电阻的效果也是一样的
 
-![b1db7b6db628b58827e5e0f7849e7f5.jpg](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510191750890.jpg)
+![b1db7b6db628b58827e5e0f7849e7f5.jpg](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510191750890.jpg){: loading=lazy width=3000 height=1702 }
 
 不难发现，阻抗由两部分构成，其中实部可以理解为这个无源一端口的“电阻”，而虚部可以理解为这个无源一端口的“电抗”，可能是正的（感性），可能是负的（容性）
 
@@ -121,7 +121,7 @@ $$
 
 由于阻抗是复数，所以它也可以画三角形来表现阻抗求和的样子，我喜欢用这种方式来分析已知电压和电流和一些内部参数，然后需要求另一些内部参数的题目。不过如果出现并联，还是比较难用有向线段来表示这种关系，所以也不是万能的。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510141441880.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510141441880.png){: loading=lazy width=1129 height=655 }
 
 这相当于加流求压法了，一个KCL一个KVL完事
 
@@ -152,19 +152,19 @@ $$
 
 注意，如果只给端口电压的有效值，可能存在多解
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510141355435.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510141355435.png){: loading=lazy width=1036 height=565 }
 
 如果是知道UR，UL，UC求U是唯一的，但是知道U，UR，UL求UC，会有黑色线的情况
 
 解题的时候，选好参考方向和参考相量（时间起点），然后根据各个元件的相量关系画相量图。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510141407640.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510141407640.png){: loading=lazy width=1132 height=744 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510141410853.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510141410853.png){: loading=lazy width=1096 height=735 }
 
 比较关键的一点是，根据有电感的那条路的电流比电压滞后一个锐角，然后画出大概的图象。然后如何解读移动电阻的时候V最大非常关键。正确的解读应该是，UR3是一个固定的值，而UR1在那里移动，因此最小的时候就是$\dot {U}_{R3}-\dot {U}_{R1}$垂直于UR1的时候，而不是UR1垂直于UR3的时候，因为UR1才是动的那个，UR3是一个确定的值。后面确认了相似关系之后就都可以解出来了。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510141422048.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510141422048.png){: loading=lazy width=1148 height=767 }
 
 这里令R1=R2
 
@@ -174,13 +174,13 @@ $$
 
 上面两道题都是并联型，就是电压是同一个，这种的话就适合把那个电压作为参考相量。还有另一种是串联型，就是电流是同一个，那么就适合把电流作为参考相量。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510141445733.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510141445733.png){: loading=lazy width=1004 height=492 }
 
 用Ib把别的全都表示出来
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510141446793.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510141446793.png){: loading=lazy width=1118 height=775 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510141449688.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510141449688.png){: loading=lazy width=930 height=536 }
 
 ##### 最大功率
 
@@ -188,43 +188,43 @@ $$
 
 此时需要用偏导来推，因为P是关于Zd=R+jX的函数，有R和X两个变量，还有一个R
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171029192.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171029192.png){: loading=lazy width=1146 height=717 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171031214.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171031214.png){: loading=lazy width=1141 height=649 }
 
 只能调R，那么就只看偏P偏R，且X=0，得到Rd方+Xd方=R方
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171032146.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171032146.png){: loading=lazy width=1131 height=698 }
 
 ##### 电桥
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171033507.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171033507.png){: loading=lazy width=1097 height=730 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171033138.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171033138.png){: loading=lazy width=756 height=461 }
 
 ##### 电路分析法
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171040736.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171040736.png){: loading=lazy width=1010 height=644 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171051114.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171051114.png){: loading=lazy width=1047 height=742 }
 
 由于控制量就是连支电流，所以不需要列多一个方程来表达控制量了
 
 ##### 电路定理
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171054714.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171054714.png){: loading=lazy width=1138 height=731 }
 
 注意这里那个系数是复数
 
 戴维宁等效一样的，也是开路电压，短路电流
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171102242.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171102242.png){: loading=lazy width=814 height=582 }
 
 要求Z变化时电流有效值不变，其实就是接一个理想电流源。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171102998.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171102998.png){: loading=lazy width=587 height=311 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171108228.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171108228.png){: loading=lazy width=831 height=554 }
 
 #### 功率
 
@@ -275,23 +275,23 @@ $$
 
 电感和电容不参与有功，只有无功功率，有功功率只由R产生，通常就用这种方法把电阻先求出来了。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171143715.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171143715.png){: loading=lazy width=1034 height=657 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171145529.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171145529.png){: loading=lazy width=980 height=395 }
 
 抓住P方+Q方=S方来做
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171146225.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171146225.png){: loading=lazy width=962 height=523 }
 
 比如对于L和C的并联，QL=100VAR，QC=-50VAR，则电网供电提供了50VAR。对于L来说，它要用100VAR，但是供电只提供了50VAR，剩下的50VAR就是C产生的50VAR的感性无功功率了
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171150112.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171150112.png){: loading=lazy width=922 height=551 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171155726.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171155726.png){: loading=lazy width=933 height=503 }
 
 我这里要好好解释一下功率表究竟怎么看方向。功率表有四个东西伸出来，其中一个弯的，一个搭到另一条线上的那两个，是用来测电压的，另外两个跟原本的电路连在一起的，是用来测电流的。星标的意思是，就是从有星标的部分，到没有星标的部分为电压/电流的从正到负的方向。对于电流来说，星标在左边那就是从左到右，星标到右边就是从右到左。电流方向和上面那个往左弯还是往右弯没有任何关系，因为上面那个用来测电压的。而电压的话，也是从有星标的（通常来说就是弯的那个）到没有星标的这样的方向。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171201280.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510171201280.png){: loading=lazy width=1011 height=733 }
 
 你得到了功率表实际测的U和A，结合功率表实际读数就能得到cosφ的值，这个φ其实就是阻抗角，剩下的要判断这个是容性的还是感性的。
 
@@ -299,17 +299,17 @@ $$
 
 并联电容可以提高功率因数
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510181009084.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510181009084.png){: loading=lazy width=1018 height=583 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510181015503.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510181015503.png){: loading=lazy width=1033 height=614 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510181018535.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510181018535.png){: loading=lazy width=993 height=681 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510181018276.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510181018276.png){: loading=lazy width=971 height=482 }
 
 解1从电流补偿的角度来解
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510181020151.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510181020151.png){: loading=lazy width=1027 height=655 }
 
 解2从产生的无功来分析
 
@@ -327,7 +327,7 @@ $$
 
 串联谐振又称电压谐振，因为相当于L和C上的电压相量相互抵消了，最后只有电阻的电压相量。此时LC两端可以被视为短路。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510262134215.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510262134215.png){: loading=lazy width=223 height=322 }
 
 谐振时的|Z|是最小的，因为R固定，j方面的分量是0的时候模最小。所以固定输入U不变，谐振时I最大，固定I不变，U最小。
 
@@ -351,11 +351,11 @@ $$
 
 对于串联RLC来说，频率越高，感性越强，这是由X_L随ω增大而增大，X_C随ω增大而减小决定的，相等的时候就是谐振的情况。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510262146252.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510262146252.png){: loading=lazy width=519 height=357 }
 
 用I=U/|Z|经过麻烦的推导表示出通用谐振曲线，其中I0是谐振时的电流
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510181100508.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510181100508.png){: loading=lazy width=1143 height=691 }
 
 选择性可以滤波，Q越大，和谐振角频率不同的地方，电流衰减很快，所以选择性就好。（只有符合谐振角频率的电流才容易通过，其他频率的电流变得很小）
 
@@ -367,13 +367,13 @@ $$
 
 实际上做题其实很简单，对于标准的套公式算就行
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510262155324.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510262155324.png){: loading=lazy width=830 height=534 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510262157948.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510262157948.png){: loading=lazy width=830 height=405 }
 
 注意如果不是基础的RLC，不能用ω0=1/sqrt(LC)，需要另外推，其实也是一样的，只要抓住定义就是等效阻抗Z虚部为零，求等效阻抗解方程就行。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510262159799.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510262159799.png){: loading=lazy width=774 height=560 }
 
 这题其实那个受控源可以等效成kL，这样整个RLC的L就是(1+k)L，这样就可以套公式了。主要还是记忆各个展开式
 
@@ -385,7 +385,7 @@ $$
 
 并联谐振可以称为电流谐振，因为L和C的电流抵消，使得端口电流和电压同相，最后只有电阻的电流相量。此时LC的并联可以被视为开路。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510262206840.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510262206840.png){: loading=lazy width=231 height=381 }
 
 然后并联谐振的品质因数定义为IC/IR，也就是这里竖的比横的，得到的是等效导纳除以电阻的电导。
 
@@ -405,53 +405,53 @@ $$
 
 对于并联RLC来说，频率越高，容性越强
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510262236848.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510262236848.png){: loading=lazy width=412 height=281 }
 
 类似地推导电压地那个复杂表达式
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510262237198.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510262237198.png){: loading=lazy width=718 height=144 }
 
 #### 混连谐振
 
 对于不是普通RLC并联的电路就要求阻抗导纳来分析了
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510262238355.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510262238355.png){: loading=lazy width=814 height=556 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510262239737.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510262239737.png){: loading=lazy width=810 height=559 }
 
 注意电路一不可能发生串联谐振，你把Y1和Y2加起来就是整体的Y，通分之后，分母全是正的，不可能为0，除非你RLC全是0。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510262239314.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510262239314.png){: loading=lazy width=797 height=521 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510262239964.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510262239964.png){: loading=lazy width=786 height=515 }
 
 由这题可见，一个电路可以同时发生串联谐振和并联谐振，而且它们的谐振角频率可以不同。
 
 电路二很有意思，它既可以在谐振时呈现出短路，也可能在谐振时呈现出断路。有的题目就利用了这一点
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511022047874.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511022047874.png){: loading=lazy width=1262 height=162 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511022047692.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511022047692.png){: loading=lazy width=436 height=308 }
 
 你看ω=2的时候，竟然UCD=UR，很罕见地出现了电压有效值之和等于总的电压的情况。其实这就说明，它们都是同相的，整个就是电阻，没有电抗了。此时，L1和C和L2那一坨就等效成了断路。而ω=4的时候，那一坨是短路的状态。这个部分和电路二并不完全相同，但是都是属于纯电抗的串并联，所以要意识到，对于这种东西是可以有两种谐振状态的，我第一次做这题完全无法想象为什么会出现ω=2的那种情况，其实就是没有掌握电路二的那种情况。
 
 我对于混连谐振一直有种不确定的感觉，因为我总感觉，好像并联谐振和串联谐振对它来说没有什么区别啊，如果发生了串联谐振，也就是Z只有实部，那显然1/Z也是只有实部啊，类似的如果1/Z只有实部，那Z也是只有实部，那不就一样了吗。但是像是电路二或者这题6.11的情况，它实部是0啊，这种情况并不是一个有限值，不能平常看待。我觉得分析的方法就是，表示出阻抗Z=f(ω)/g(ω)之后，把分母实数化，分子可以是实数加虚数，当分子虚部为0的时候，求出来的就是串联谐振的谐振角频率。而并联谐振呢，就是把分子变成实数，然后分母是实数加虚数，虚部为0的时候求出来并联谐振角频率。所以总结下来其实分析混连谐振就是求阻抗，经过分母/分子的实数化，看分子/分母的虚部有没有可能等于0。
 
-![a84697b41048ffa3040105d1a4f4e86.jpg](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511022101180.jpg)
+![a84697b41048ffa3040105d1a4f4e86.jpg](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511022101180.jpg){: loading=lazy width=1345 height=1048 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511022108849.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511022108849.png){: loading=lazy width=1158 height=677 }
 
 这题相对电路一又有变化，其实你也是要先分析阻抗，这里A1电阻不计提供了很大的便利，最后求出来Z=(R1//R2)+j(L/C)/(1/ωC-ωL)。分析虚部。显然你没法做到分子等于0，因为L和C都非零，所以也就不可能发生串联谐振。所以就只能发生并联谐振。并联谐振，电抗部分等效断路，所以A2读数0。其实这里连R1和R2都不用分析了，就是L和C的一个并联谐振，R1R2没有电流。所以就是LC内部在那里有个电流循环，所以A1读数就是L上的电流，也是C上的电流。由于U直接接在L和C两端，所以就直接除就得到I了
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/20251102212459.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/20251102212459.png){: loading=lazy width=1214 height=807 }
 
 这题又有了一些变化，这题就不是谐振了，本质上是一个让阻抗最大的情况，或者说让导纳最小，让导纳没有虚部。这题如果用阻抗来算，比较复杂，分母有理化很麻烦，如果用导纳来算，就很简单了，然后你就让虚部为0就好。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510211352815.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510211352815.png){: loading=lazy width=927 height=695 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510211353911.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510211353911.png){: loading=lazy width=1067 height=609 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510211353227.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510211353227.png){: loading=lazy width=1097 height=757 }
 
 如果要换成滤去低频，得到高频，就把C3改为L3
 
@@ -498,7 +498,7 @@ $$
 
 标记同名端（星）的作用是，如果如果你的电流是从L1带星的流向不带星的方向，那么在L2上产生的正的互感电压，就应该也是从带星的指向不带星的。如果你选的电压参考方向和这个正的方向相反，那么就要写成$-j\omega M\dot I_1$
 
-![a10fd233f74285630f4a96e58e73dfd.jpg](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511022213360.jpg)
+![a10fd233f74285630f4a96e58e73dfd.jpg](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511022213360.jpg){: loading=lazy width=1450 height=1056 }
 
 看自感电压是正还是负，就根据自己是关联参考方向还是非关联参考方向，关联则为+，这是之前就知道的东西，不是这里互感教的新知识。看互感电压是+还是-，就根据选的电压方向是否和另外那个电感的电流流向是相同来判断，如果你选的电压方向是从有标记到无标记，那么如果另外那个的电流也是有标记到无标记，那么就是+，否则为-，这和你这一端是关联还是非关联没有任何关系，只和旁边那个的电流方向是否和你这个电压方向“关联”来决定。
 
@@ -508,7 +508,7 @@ $$
 
 如果存在磁耦合，电感的阻抗不能当成jwL（因为相当于多了一个受控源），只能先分析电容和电阻，画相量图。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510211456774.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510211456774.png){: loading=lazy width=1059 height=720 }
 
 像是这题，就是把互感产生的电压也算上，U2是并联电路两端电压，那么X1那条路的电压就是UX1+UM+UR1，其中UM，如果把那条路掰过来，使得同名端在同一个位置，那么就发现两个的电压电流方向是不一样的，所以有负号，是-jwM的关系
 
@@ -520,7 +520,7 @@ $$
 
 去耦就是通过等效变换，使得不用分析互感，电感回归原来的纯电感的状态，从而简化分析。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510211443980.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510211443980.png){: loading=lazy width=967 height=587 }
 
 最简单的去耦就是写成受控源，不过这和你直接分析互感电压也没什么不同。注意互感电压可以改变有功功率，这一对受控源会吸收或发出有功功率，所以此时功率表测出来的就不完全是I方R了
 
@@ -528,11 +528,11 @@ $$
 
 电感并联的表达式相对复杂，不建议记，自己推就行
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510211512157.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510211512157.png){: loading=lazy width=1052 height=575 }
 
 注意，等效变换后，1，2，3中间那个公共点，和变换前的那个交点不是同一个点。外特性的相同只能是1，2，3这三个点往外看
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510211515093.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510211515093.png){: loading=lazy width=988 height=546 }
 
 注意这个-M不能等效为电感（因为电感是正的jwL），也不能等效为电容（电容的ω在分母，但是这里不是）
 
@@ -540,27 +540,27 @@ $$
 
 我要补充一个可能会产生的疑问，就是我如何确定，L1-M或L2-M究竟是感性还是容性呢。实际上这个如果没有已知值确实不好确定，现在唯一知道的就是M≤根号下L1L2，那L1-M≥$\sqrt{L_1}(\sqrt{L_1}-\sqrt{L_2})$，那终究落到L1和L2的相对大小。如果L1>L2那一定能确定L1-M是感性的，但是L2-M仍然有容性的可能。所以如果M未知就真的难以确定。后面有一道题就非常困难。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510211519067.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510211519067.png){: loading=lazy width=1028 height=661 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510211522702.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510211522702.png){: loading=lazy width=1059 height=671 }
 
 这里问Z为多少的时候最大功率，那显然还是要搞戴维宁等效，那就求开路电压短路电流或等效阻抗
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510211522628.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510211522628.png){: loading=lazy width=969 height=585 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510211529803.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510211529803.png){: loading=lazy width=1009 height=680 }
 
 这里我有个疑问，如何确定发生并联谐振的部分究竟是哪里？为什么不包括M？其实这里包不包括M都没关系，因为它如果ab并联谐振了，相当于断了，那M也相当于断了。其实你把阻抗表达式写出来就发现有没有这个M，要发生并联谐振，表达式都是一样的。
 
 有互感耦合时，节点电压法不太好用，因为耦合相当于有受控源，还要搞附加方程，因此互感耦合的时候尽量用回路电流法
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510211536337.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510211536337.png){: loading=lazy width=1055 height=661 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511022309044.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511022309044.png){: loading=lazy width=1204 height=103 }
 
 题目有问题，没有I3，应当为I，然后没有R2，就是R
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511022309001.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511022309001.png){: loading=lazy width=360 height=296 }
 
 这道题非常难，因为是逆问题，而且M，L1，L2的关系不知道，所以你甚至没法直接把容性感性判断出来，所以向量图也存在困难。
 
@@ -570,7 +570,7 @@ $$
 
 ##### 空心变压器
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511031245693.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511031245693.png){: loading=lazy width=458 height=351 }
 
 电路模型是这样的，互感线圈中有电源US的那个叫做一次侧或原边，没电源（接负载Z）的那个叫做二次侧或副边。
 
@@ -582,9 +582,9 @@ $$
 
 US发出的有功一部分由R1消耗，还有一部分由一次侧的等效受控源吸收了，然后被一次侧受控源吸收的这一部分又传给二次侧的等效受控源，然后这个受控源发出有功，由二次侧的R2和Z的实部的电阻吸收了
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510281357562.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510281357562.png){: loading=lazy width=1168 height=751 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510281357426.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510281357426.png){: loading=lazy width=1070 height=405 }
 
 ##### 理想变压器
 
@@ -594,11 +594,11 @@ US发出的有功一部分由R1消耗，还有一部分由一次侧的等效受�
 
 n为N1/N2
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510281416007.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510281416007.png){: loading=lazy width=1109 height=671 }
 
 如果同名端不同的话，那你就给电压电流的比值关系加个负号就行，或者如果电流不同的话，也是加负号。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510281423089.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510281423089.png){: loading=lazy width=1181 height=774 }
 
 法一用戴维宁等效，将RL以外的用开路电压和短路电流求出Rd, Ud，那么就求通过RL的最大电流，用基本不等式可以搞定
 
@@ -606,9 +606,9 @@ n为N1/N2
 
 再来一道相对复杂的题目
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511111518739.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511111518739.png){: loading=lazy width=858 height=50 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511111518402.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511111518402.png){: loading=lazy width=884 height=301 }
 
 L1和L2顺接等效于L1+L2+2M
 
@@ -624,7 +624,7 @@ L1和L2顺接等效于L1+L2+2M
 
 三相电源和三相负载有且只有这些样子
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511031317275.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511031317275.png){: loading=lazy width=731 height=556 }
 
 a和b的叫Y接，c和d的叫Δ接。c很少出现，就算出现也不怕，因为c相当于告诉你线电压，和a其实是一样的。我们是更加喜欢Y接的，因为它通常会在对称的时候提供一个自然等位点，也就是中间那个节点，所以凡是遇到了Δ接，先经过Y-Δ变换，把阻抗变成Z/3先，分析完之后，如果真的要你求原本负载的相电流相电压，你再变回去分析。
 
@@ -634,17 +634,17 @@ a和b的叫Y接，c和d的叫Δ接。c很少出现，就算出现也不怕，因
 
 实际做题的时候，通常都是对称三相电路，也就是电源对称，负载对称，线路对称。除了电源的相位两两之间差120度之外，其他都不变。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511031340661.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511031340661.png){: loading=lazy width=855 height=337 }
 
 虽然这里左边图给的是阻抗的，不过对于对称三相交流电源也是一样的，都满足这样的关系。画图的时候，总是把相电压UA作为参考向量，那么UB就是-120度，UC是正120度，这是正序（通常）的样子。而线电压UAB其实就是UA-UB，向量运算其实是3030120度的三角形，那么也就能得到是根号三的关系，然后差了30度，因此UAB也总是380∠30°。这里还要说一下数值的事情。约定220×根号3=380，实际当然有偏差，但是就都这么用了。通常线电压给的都是380，那也就能得到相电压是220V了。
 
 对于Y-Y的接法有三相四线制和三相三线制。三相四线多的那条线就是把中间的那个点连起来了，这两个点在理想情况下就是自然等位点，连不连没关系，但是实际电路中总会有点偏差，把它们连起来可以减少“中点漂移”的程度。中（性）点漂移就是O和O'之间并不是完全自然等位的关系，这个时候把它们接起来，可以分担这个不平衡，让他们差的没那么多，维持各相电压接近额定值，不然可能会出现有的相电流太大导致烧坏，有的相电流不足运转不起来的情况。做题倒是没有遇到专门对于这个的分析。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510281444285.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510281444285.png){: loading=lazy width=1149 height=753 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510281512354.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510281512354.png){: loading=lazy width=1089 height=820 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510281513754.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510281513754.png){: loading=lazy width=1184 height=845 }
 
 对于Δ，真的要分析的时候，也是始终把AB的放在参考相量，这样画出来是最好看的。
 
@@ -652,15 +652,15 @@ a和b的叫Y接，c和d的叫Δ接。c很少出现，就算出现也不怕，因
 
 计算其实很简单，流程很标准。对于对称三相的，首先看有没有Δ接负载，如果有，等效变换成Y接。完成等效之后，只需要画A相的情况，把电源，负载给画出来，然后呢自然等位点的位置用虚线连接起来，然后不用管其他相的情况。接着就在这个很简单的回路里面，把线电流都算出来，就用普通的正弦交流分析方法，算完之后，A相的电压电流，-120度就是B相的，+120度就是C相的，这样就求完了。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510281519873.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510281519873.png){: loading=lazy width=1208 height=759 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510281520641.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510281520641.png){: loading=lazy width=1113 height=674 }
 
 这样可以求出变换后的情况，不过呢还要求变换前的情况。由于变换之后变成Y，相电流等于线电流，所以你现在可以先得到外面的线电流，然后再用Δ情况下，相电流和线电流的关系就可以得到相电流了
 
 补充一种看似不对称，但是仍然可以用对称三相来分析的情况
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511031418473.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511031418473.png){: loading=lazy width=1165 height=741 }
 
 这里ZL是不对称的部分，但是由于它接在理想电压源两端，所以可以等效掉，对于没有它的部分，仍然是一个对称三相的情况。那么你可以先求出来I'A, I'B, I'C，然后再单独求IL，然后再根据电流的关系求出原本的IB和IC，对于IA，由于它自己就是原本的样子所以不用再改了，所以终归还是简单的。
 
@@ -670,11 +670,11 @@ a和b的叫Y接，c和d的叫Δ接。c很少出现，就算出现也不怕，因
 
 有一种特别的装置就是封装起来的，只告诉你P和cosφ。这个P是里面对称三相的总的P，φ就是阻抗角。凡是遇到这种，就当作是一个Y接，由于相电压已知（就是电源提供的电压），用P的表达式直接求出线电流（也是相电流），然后用阻抗角直接得到相电流的相量，就可以求阻抗了。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311015242.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311015242.png){: loading=lazy width=1131 height=711 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311015429.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311015429.png){: loading=lazy width=1138 height=751 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311019807.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311019807.png){: loading=lazy width=1150 height=745 }
 
 注意此处功率表的计算，必须严格按照UIcos<U, I>来算
 
@@ -693,7 +693,7 @@ W1+W2=P总对于对称和不对称都是成立的，因为用的是纯瞬时值�
 
 总有功功率比较好解释，而总无功功率就没法这么容易推了，需要结合相位差的关系来证明
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511051036130.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511051036130.png){: loading=lazy width=713 height=380 }
 
 注意，Q不是直接的P2-P1而是有一个根号三的系数。
 
@@ -701,7 +701,7 @@ W1+W2=P总对于对称和不对称都是成立的，因为用的是纯瞬时值�
 
 两功率表法的另外一种接法是这样的
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511051036462.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511051036462.png){: loading=lazy width=398 height=236 }
 
 总有功功率也是W1+W2，推导和前面一样，无功功率用相量推导出来是$\sqrt 3 (W_1-W_2)$，和前面有符号的差异。如果不想区分的话直接用绝对值也可以。
 
@@ -713,17 +713,17 @@ W1+W2=P总对于对称和不对称都是成立的，因为用的是纯瞬时值�
 
 不对称三相就只能用直流移植过来的电路分析法来求了。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510281526845.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510281526845.png){: loading=lazy width=1146 height=805 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510281531992.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510281531992.png){: loading=lazy width=1151 height=796 }
 
 只知道线电压求不出相电压，因为第三个是冗余方程。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510281531934.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510281531934.png){: loading=lazy width=1187 height=557 }
 
 一种处理方法是设其中一个为0
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311030821.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311030821.png){: loading=lazy width=841 height=557 }
 
 这题如果直接分析，由于O1O2连了，所以就不能当作对称的了。因为想要还用对称分析，就想要把O1O2开路，于是想到戴维宁等效求开路电压，然后可以推出其实O1还是和O一样的，然后呢用节点电压法求UO2，UO2也就相当于UO2O1也就是开路电压。然后求等效阻抗，就把电压源置零，最后的等效其实是比较简单的，就是并联电阻，和并联RLC的串联，之后就是在一个小电路里求要求的东西就行。
 
@@ -755,7 +755,7 @@ A_n&=\sqrt {a_n^2+b_n^2}, 是关于n的偶函数\\
 \end{align}
 $$
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511122151904.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511122151904.png){: loading=lazy width=884 height=849 }
 
 实际上常数就是平均值，对于这种很规律的一眼看出来是0就行了
 
@@ -771,15 +771,15 @@ $$
 
 对于前面提到的那个方波，单边频谱和双边频谱分别是这样的
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511122233272.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511122233272.png){: loading=lazy width=837 height=340 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511122233080.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511122233080.png){: loading=lazy width=1005 height=291 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311106274.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311106274.png){: loading=lazy width=1180 height=798 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511122234367.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511122234367.png){: loading=lazy width=1087 height=639 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511122235212.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511122235212.png){: loading=lazy width=819 height=457 }
 
 周期函数的频谱是离散的，最小间隔是ω1，非周期函数的频谱是连续的
 
@@ -814,36 +814,36 @@ $$
 
 分析其中一个频率的时候，其余频率电压电流表的置零
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311159824.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311159824.png){: loading=lazy width=1191 height=817 }
 
 务必注意分析谐波的时候，电感电容的阻抗会随着频率改变
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311159557.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311159557.png){: loading=lazy width=1161 height=731 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311200507.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311200507.png){: loading=lazy width=1043 height=722 }
 
 此处功率可以相加。之前直流那里说用叠加原理的时候功率不能相加，是因为之前是对于同一频率来说的，此处是不同频率的功率，是可以相加的。对于同一频率（比如都是直流，或者都是同一个ω），用叠加原理的时候不能相加。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311204826.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311204826.png){: loading=lazy width=1027 height=731 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311205959.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311205959.png){: loading=lazy width=1155 height=772 }
 
 分频率来看，多个源，同时分析直流，同时分析基波等等，如果没有相关频率就置零
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311206880.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311206880.png){: loading=lazy width=1161 height=803 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311209855.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311209855.png){: loading=lazy width=1007 height=690 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311210624.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311210624.png){: loading=lazy width=1110 height=795 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311211712.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311211712.png){: loading=lazy width=1095 height=743 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311211247.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311211247.png){: loading=lazy width=1139 height=642 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311218751.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311218751.png){: loading=lazy width=836 height=581 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311220100.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311220100.png){: loading=lazy width=774 height=383 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311220778.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510311220778.png){: loading=lazy width=822 height=390 }
 
 本页总阅读量<span id="busuanzi_page_pv"></span>次

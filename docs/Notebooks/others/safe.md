@@ -12,15 +12,15 @@
 
 ### 初中数学
 
-![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141315795.jpg)
+![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141315795.jpg){: loading=lazy width=2188 height=3184 }
 
-![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141315047.jpg)
+![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141315047.jpg){: loading=lazy width=2228 height=3352 }
 
-![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141315736.jpg)
+![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141315736.jpg){: loading=lazy width=2224 height=3448 }
 
-![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141315136.jpg)
+![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141315136.jpg){: loading=lazy width=2308 height=3656 }
 
-![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141315199.jpg)
+![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141315199.jpg){: loading=lazy width=2216 height=3472 }
 
 ### 高中数学
 
@@ -30,15 +30,15 @@
 
 第一部分的内容质量高，略有不足的部分就是函数部分整理得仍然不够详尽
 
-![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141315954.jpg)
+![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141315954.jpg){: loading=lazy width=2226 height=3384 }
 
-![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141315023.jpg)
+![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141315023.jpg){: loading=lazy width=2426 height=3336 }
 
-![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141315246.jpg)
+![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141315246.jpg){: loading=lazy width=2413 height=3572 }
 
-![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141316975.jpg)
+![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141316975.jpg){: loading=lazy width=2327 height=3336 }
 
-![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141316703.jpg)
+![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141316703.jpg){: loading=lazy width=2468 height=3556 }
 
 #### 第二部分
 
@@ -46,10 +46,10 @@
 
 第二部分的内容中推荐直线与圆，圆锥曲线。至于导数，数列，排列组合，我自认为学的不好，在这几个板块也没有投入足够的时间。
 
-![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141316481.jpg)
+![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141316481.jpg){: loading=lazy width=2219 height=3076 }
 
-![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141316747.jpg)
+![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141316747.jpg){: loading=lazy width=2220 height=3000 }
 
-![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141316474.jpg)
+![](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202508141316474.jpg){: loading=lazy width=2376 height=3224 }
 
 本页总阅读量<span id="busuanzi_page_pv"></span>次

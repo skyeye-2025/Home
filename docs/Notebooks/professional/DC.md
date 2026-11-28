@@ -16,7 +16,7 @@
 
 用理想元件的组合表示实际电路元件
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509161404326.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509161404326.png){: loading=lazy width=1019 height=458 }
 
 集总参数电路模型的使用条件：电路线度l<λ/30=$\nu$/30f，$\nu$是光速。因此频率越高，能用集总参数电路模型的电路尺寸就越小。本质上是因为传输的时候有延时，当频率太高的时候，时差造成的相位差会大大增加到不可忽略的地步，于是就不能用集总参数模型粗略认为传输的时候电压是相同的了。除此以外还有系统磁链守恒，电荷守恒的要求。
 
@@ -43,7 +43,7 @@ $$
 
 电动势是单位正电荷从电源负极移到正极过程中非电场力做的功，电动势的大小等于电路的开路电压。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509161431546.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509161431546.png){: loading=lazy width=310 height=332 }
 
 电动势不是代数量，方向从低电位指向高电位，从负极板指向正极板
 
@@ -61,7 +61,7 @@ $$
 
 之所以要搞出关联和非关联，是因为对于电阻来说关联参考方向是符合实际的，而对于电压源电流源来说，非关联参考方向是符合实际的，所以非关联参考方向是有其现实意义的，并不是没事找事。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509161445051.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509161445051.png){: loading=lazy width=937 height=313 }
 
 用箭头来表示电流的参考方向，用正负号来表示电压的参考方向
 
@@ -75,13 +75,13 @@ $$
 
 对于非时变线性电阻，如果是关联参考方向就U=RI，非关联就是U=-RI，不过平时都是用关联参考方向就是了
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509161451022.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509161451022.png){: loading=lazy width=853 height=671 }
 
 这几个例子非常关键，用来解释使用KVL的时候应该如何快速写出。首先整体是有一个大的方向的，也就是表的横跨两端的那个U。那个U的方向一旦确定，那么一个虚拟的电流就确定了，就是从那个U的+开始，到-结束。然后你就顺着这个流向看下去，遇到电阻的时候，看电阻的电流的参考方向是否与这个虚拟的电流一致，如果一致那就写成IR，不用加负号，如果不一致，那就加负号。而对于电压源，需要看是否沿着这个电流发生压降，如果是压降，也就是从+到-，那么就是＋Us，如果是从-到+是升压，那就要取负号。压降为正，升压为负。
 
 然后在习题里面遇到了一道题当时困扰我
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509201325157.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509201325157.png){: loading=lazy width=323 height=245 }
 
 题目是要求UL，在分析这个电路的时候要给右边那个矩形绕一圈写KVL，然后我就遇到了问题。我首先是假设电流参考方向是逆时针的，因为那个受控源的流向是这样的，而由于R，RB，受控源在同一支路，所以它们的电流是一样的。那么开始写，ΣUs=ΣIR，μUgk=IRB...，然后写到RL那里我就傻眼了，因为我发现如果按照逆时针方向的电流的话，那么它是非参考方向，那就不能用我理解的方式去直接写出来了，需要考虑正负号了。但是后来我发现，其实不管它的UL选的是什么方向，我只要确定了参考电流方向都能直接写出。原理是这样的，首先RL的电流参考方向是从下往上的，和电压参考方向并不关联。在写KVL的时候，实际写出来的是电压，此处是升压，所以应该是-UL，但是由于这里是非关联参考方向，所以UL应当是-IRL，所以最后展开之后，仍然是μUgk=IRB+IRL，如果UL选的方向是反过来的，那就不用负负得正地这么绕一圈了，所以其实写KVL的时候不用管电阻的电压参考方向是怎么选的，只用看参考电流方向就可以了。
 
@@ -89,7 +89,7 @@ $$
 
 分析理想二极管的时候，首先假设二极管两侧断路，然后用拓展的KVL求出其两端的电压是多少，如果正向电压多于0.7V，那么就认为是正向导通的，就可以把它当成导线了。如果正向电压少于0.7V，或者为负，那么就是开路了
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509161543868.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509161543868.png){: loading=lazy width=1005 height=608 }
 
 电感是用来体现磁场储能的
 
@@ -103,7 +103,7 @@ $$
 
 电感不是电阻那样的即时元件而是记忆元件
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509201359073.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509201359073.png){: loading=lazy width=808 height=493 }
 
 电感有通直流阻高频的作用，有感抗
 
@@ -111,7 +111,7 @@ $$
 
 对于线性非时变电容，即库伏特性曲线的斜率恒定
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509161509536.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509161509536.png){: loading=lazy width=974 height=665 }
 
 容抗和频率是成反比的
 
@@ -123,9 +123,9 @@ $$
 
 用电阻和理想电压源的串联表示实际电压源
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509161521821.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509161521821.png){: loading=lazy width=816 height=295 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509161524174.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509161524174.png){: loading=lazy width=1014 height=268 }
 
 电压源电压为0时视为短接导线，内阻为0的时候是理想电压源
 
@@ -137,15 +137,15 @@ $$
 
 用电阻和理想电流源的并联表示实际电流源
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509161523746.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509161523746.png){: loading=lazy width=658 height=308 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509161523259.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509161523259.png){: loading=lazy width=964 height=282 }
 
 电流源电流为0时视为开路，内阻无穷大时是理想电流源
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509161527964.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509161527964.png){: loading=lazy width=1050 height=684 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509161531805.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509161531805.png){: loading=lazy width=1053 height=623 }
 
 简单介绍运算放大器
 
@@ -155,7 +155,7 @@ $$
 
 不过我还是不明白为什么Up和Uout中间有别的东西的时候，也就是Up和Uout已经不一样了，还能保证Up=Un，不过现在就先暂时用着
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510031420502.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510031420502.png){: loading=lazy width=1616 height=630 }
 
 对于运算放大器分析的时候用“虚短虚断”的方法。运算放大器有两个输入一个输出。虚断的意思是，由于运算放大器两个输入端的阻抗被设计成了无穷大，因此实际上输入的那两条路可以当作没有电流，也就是断路。而虚断的意思是，当输出端和负的那个输入相连的时候，两个输入端的电位是相同的，这是因为运算放大器有“深度负反馈”，可以即时把负的那个输入和输出的电压关联起来相等。
 
@@ -163,9 +163,9 @@ $$
 
 https://www.bilibili.com/video/BV1VeQdYUELe
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509161545336.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509161545336.png){: loading=lazy width=1106 height=560 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509161545953.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509161545953.png){: loading=lazy width=1088 height=719 }
 
 ### 基尔霍夫定律
 
@@ -219,7 +219,7 @@ $$
 
 我发现可以通过几个原则来确定应该怎么列更好。我觉得首先列一个式子就能直接解出的是很好的，这需要KCL或KVL里只有一个未知量。然后呢因为你要求题目要求的物理量，所以包含那些物理量的KCL或KVL肯定是要有的。然后呢我还发现电阻所在支路上的电流是好求的，因为你只要找到一个回路里面除了那个电阻之外其他全都是电压源，那么列KVL求出它的电压就能用欧姆定律直接求出它的电流。因此列KVL的时候尽量找有电压源的支路，列KCL的时候尽量找有电流源的支路
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509191632368.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509191632368.png){: loading=lazy width=507 height=384 }
 
 例如这样挑选回路就可以直接求出上面两个电阻所在支路的电流。
 
@@ -239,7 +239,7 @@ $$
 
 如果在一个电路里面无论怎么改变某一块，其两端的电压不变，就说明这一块两端是自然等位点，或者是其他部分可以等效为理想电压源（可以戴维宁等效，不能诺顿等效）
 
-![320faa7bbb828aac7ff6faa06dc23ce.jpg](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511141101423.jpg)
+![320faa7bbb828aac7ff6faa06dc23ce.jpg](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511141101423.jpg){: loading=lazy width=872 height=502 }
 
 这题R以外可以等效为理想电压源（理论上），如果只是解题，你把I设出来，把U列出来，然后呢为了让U为一个定值就让I的系数为0就行，这样可以解出R3。
 
@@ -251,43 +251,43 @@ $$
 
 若桥和桥臂形成的两个交点是自然等位点，则对臂电阻相乘相等，这个电桥称为平衡电桥。这种情况下桥就可以当成短路也可以当成断路，这两个分析出来结果是一样的，可以在电路分析中简化
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509202222418.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509202222418.png){: loading=lazy width=1022 height=712 }
 
 另外还可以把等电势的点当成同一个点，从而重新画电路使得更容易分析。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509191107236.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509191107236.png){: loading=lazy width=1091 height=744 }
 
 下面这个题没有改变电路的结构，而是画成了更加好看的方式，找到了里面的电桥结构（两个点之间连一个电阻，然后伸出去四个桥臂）。其实要画这个不是那么直观的，你如果把CD和AB一样竖着放，那么你画出来的还是交错地看不明白，把CD横着放才能看的明白是一个电桥的结构。我觉得首先要明确电桥是一个五个电阻的结构，下面这个题变出来的不是一般的电桥，因为一般的电桥是工字的，但是这里它两边粘起来了，当然也可以分开地画成矩形。更为直接的是找到两个点，分别连了三个电阻，而且其中一个电阻就在他们两个的连线中间，这样就可以确定电桥结构了。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509191107253.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509191107253.png){: loading=lazy width=1147 height=720 }
 
 下面就是用的更加极致了，其实就是把等电势点当作连起来的点，就可以看成同一个点了
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509191119082.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509191119082.png){: loading=lazy width=1131 height=572 }
 
-![4066780148e97edde29d8216bea71b3.jpg](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509202233783.jpg)
+![4066780148e97edde29d8216bea71b3.jpg](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509202233783.jpg){: loading=lazy width=1681 height=524 }
 
 翻出以前的笔记
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509202237706.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509202237706.png){: loading=lazy width=1121 height=758 }
 
 Y-Δ变换
 
 用GU=I和KCL可以分别得到Y电路和Δ电路中用φ和G来表示I的方程。为了让二者等效，让系数（G的那个项）相同，进而导出R的关系。最后的那个等式描述了端口特性相同的Y和Δ电路的R之间满足的关系。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509191130021.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509191130021.png){: loading=lazy width=971 height=707 }
 
 记住等效的时候三角形的电阻更大
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509191130351.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509191130351.png){: loading=lazy width=986 height=716 }
 
 Y-Δ变换通常用来解决不平衡电桥，改变它的形状从而让电路更简单
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509191133820.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509191133820.png){: loading=lazy width=1124 height=727 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509202300802.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509202300802.png){: loading=lazy width=1117 height=291 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509202300110.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509202300110.png){: loading=lazy width=1028 height=337 }
 
 第二个这个变换妙，因为三个电阻都是一样的所以结果就很容易写出来
 
@@ -295,9 +295,9 @@ Y-Δ变换通常用来解决不平衡电桥，改变它的形状从而让电路�
 
 另外还要准备一种“无穷进一”类型的题目，就是要你分析一个无穷下去的电阻拼起来的总体的电阻。这个时候要找出其中的重复单元，然后分析这个单元和剩下的无穷的是怎么连接的，然后设无穷的电阻为一个未知数，然后呢根据x和这个单元连起来的电阻等于x，然后解出来x
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509202303362.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509202303362.png){: loading=lazy width=660 height=148 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509231339698.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509231339698.png){: loading=lazy width=294 height=279 }
 
 对于含有受控源的无源一端口，需要用加流求压或加压求流法（在端口上加一个电流源求电压，或加一个电压源求电流），这里右边支路的R可以直接等效没有，然后用KCL得到2Ω上的电流是4I，那么它两端的电压是8I，那么U/I=8就得到等效电阻是8Ω。如果是2Ω右边那个支路当作一端口网络来分析，那么求电压还是要靠2Ω两端的电压是8I，但是注意这里I就变成了-3I，注意方向，那么求出来的等效电阻是-8/3Ω。而与这个2Ω并联后，算出来的阻值仍然是8Ω，这说明含有受控源的等效电阻可能是负值，而且同样符合并联的规律。
 
@@ -311,13 +311,13 @@ Y-Δ变换通常用来解决不平衡电桥，改变它的形状从而让电路�
 
 电流源和电压源串联就等效于电流源，电流源和电压源并联就等效于电压源。谁和电流源串就等效于电流源，谁和电压源并联就等效于电压源
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509191150593.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509191150593.png){: loading=lazy width=1040 height=678 }
 
 要关注方向，电流流出的方向相同，然后满足那些关系才能等效。
 
 注意实际电压源电流源的等效完之后还是有电阻的，不要以为就只剩下理想电压源或电流源了
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509191153131.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509191153131.png){: loading=lazy width=801 height=636 }
 
 短路和开路的特性也是一样的
 
@@ -325,21 +325,21 @@ Y-Δ变换通常用来解决不平衡电桥，改变它的形状从而让电路�
 
 此变换也适用于受控源，但是要注意哪里是变化的哪里是不变的，但是受控源的特性是控制量定了才能定，受控源变换的时候不能把控制量给变没有了。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509191158783.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509191158783.png){: loading=lazy width=1093 height=683 }
 
 从上面这题可以看出受控源的那个系数是有讲究的不能乱取，否则电路会出问题
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509221957583.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509221957583.png){: loading=lazy width=910 height=687 }
 
 这样只有两个节点的图用后面学的节点电压法很快
 
 多电源的时候注意可以变换
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509191159767.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509191159767.png){: loading=lazy width=1096 height=733 }
 
 注意变换后的电路里就没有I_1了，只有外电路的结果是正确的，如果要得到I_1，需要回到变换前的电路，用已经求出的I_2来求出I_1
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509191204381.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509191204381.png){: loading=lazy width=1140 height=793 }
 
 注意遇到那种没有画全的，在某些点标了电压，但是电路没有串好的，需要补画好电压源才能继续分析
 
@@ -361,11 +361,11 @@ Y-Δ变换通常用来解决不平衡电桥，改变它的形状从而让电路�
 
 回路满足：①连通图的子图②连通③每个节点关联支路数恰好为2
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509191215707.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509191215707.png){: loading=lazy width=900 height=376 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509191216886.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509191216886.png){: loading=lazy width=1072 height=750 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509231353389.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509231353389.png){: loading=lazy width=1262 height=573 }
 
 网孔和基本回路有交集，但是也有不相等的部分
 
@@ -375,11 +375,11 @@ Y-Δ变换通常用来解决不平衡电桥，改变它的形状从而让电路�
 
 单连支回路对应KVL
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509231353959.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509231353959.png){: loading=lazy width=1170 height=159 }
 
 做一个封闭面，如果把这个面交到的所有支路都移走，剩下两个子图，这两个子图仍然连通，那么这个面交到的那些支路就叫一个割集。只有一个点的也叫连通的子图
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509231354262.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509231354262.png){: loading=lazy width=1200 height=449 }
 
 基本割集数=树枝数=n-1
 
@@ -389,13 +389,13 @@ Y-Δ变换通常用来解决不平衡电桥，改变它的形状从而让电路�
 
 先给节点标记，然后任取n-1个节点列KCL，然后对所有网孔列KVL
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509231409458.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509231409458.png){: loading=lazy width=1139 height=767 }
 
 如果有电流源，电流源所在回路的KVL可以不列
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509231419188.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509231419188.png){: loading=lazy width=1137 height=698 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509231419763.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509231419763.png){: loading=lazy width=1139 height=717 }
 
 除非题目就是要你求电流源的电压，否则不需要经过电流源列KVL
 
@@ -403,15 +403,15 @@ Y-Δ变换通常用来解决不平衡电桥，改变它的形状从而让电路�
 
 然后选KVL的回路的时候，尽量把电流源所在支路放在连支上面
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509231429399.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509231429399.png){: loading=lazy width=1088 height=601 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509231429530.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509231429530.png){: loading=lazy width=1090 height=676 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509231430524.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509231430524.png){: loading=lazy width=1131 height=652 }
 
 如果含受控源，可以把受控源当作独立电源和前面的原则相同来列，然后还要补充附加方程用未知量表示控制变量。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509231434540.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509231434540.png){: loading=lazy width=1128 height=678 }
 
 1）支路电流法是以支路电流为变量，对n-1个独立节点列KCL方程（可得n-1个独立方程），对b-n+1个独立回路列KVL方程（可得b-n+1个独立方程），共得b个线性方程，然后求解此方程组，从而得到b个支路电流变量的求解方法。
 
@@ -433,13 +433,13 @@ Y-Δ变换通常用来解决不平衡电桥，改变它的形状从而让电路�
 
 本质上就是公式套公式
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509261525762.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509261525762.png){: loading=lazy width=1139 height=685 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509261525991.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509261525991.png){: loading=lazy width=1150 height=719 }
 
 带进去就是这样子。主回路电流×自电阻的原因是KVL就是这样的，而相邻回路电流×互电阻的原因是你这个回路里面有些实际的电流是要用多个连支电流表达的，把叠加的分开，就产生了所谓的“相邻回路电流×互电阻”，第三项和KVL完全一样。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509231513673.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509231513673.png){: loading=lazy width=1107 height=706 }
 
 #### 网孔电流法
 
@@ -477,15 +477,15 @@ Y-Δ变换通常用来解决不平衡电桥，改变它的形状从而让电路�
 
 通过n-1个节点电压，可以表示出所有I，就用欧姆定律来表示就可以了
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509261020265.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509261020265.png){: loading=lazy width=1129 height=738 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509261024933.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509261024933.png){: loading=lazy width=1121 height=750 }
 
 第一个式子是以①为主节点
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509261027470.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509261027470.png){: loading=lazy width=1156 height=778 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509261027049.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509261027049.png){: loading=lazy width=1161 height=811 }
 
 当整个电路只有两个节点，就不会出现左边第二项，因为没有互电导了，那么就可以一个式子全部写出来。遇到这种情况优先用节点电压法
 
@@ -495,7 +495,7 @@ Y-Δ变换通常用来解决不平衡电桥，改变它的形状从而让电路�
 
 对于有纯电压源的支路然后节点又少的电路来说，用节点电压法很方便。但是如果有超过一个电压源，要分情况考虑，如果电压源的支路是接首尾相连的，那么用节点电压法也很好，因为几个节点电压直接知道了。但是如果有些电压源是孤立的，列KCL的时候会出现问题，因为没办法纯用电压来表示电流了，应对方法就是把这个电压源等效成电流源，这样就好列了。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509261124246.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509261124246.png){: loading=lazy width=1136 height=728 }
 
 本质上就是把它的电流给设出来了然后补充了电压的条件
 
@@ -511,7 +511,7 @@ Y-Δ变换通常用来解决不平衡电桥，改变它的形状从而让电路�
 
 叠加定理只适用于==线性电路==求==电压和电流==，功率不能叠加，必须把电流或电压求出来（这一步电路和电压可以用叠加定理），然后用功率的公式。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281402339.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281402339.png){: loading=lazy width=1162 height=760 }
 
 ##### 线性定理
 
@@ -521,15 +521,15 @@ Y-Δ变换通常用来解决不平衡电桥，改变它的形状从而让电路�
 
 那用叠加定理一个一个源地分析的时候，那你就可以对于每一个源单独用线性定理了，综合起来就是这样的表达式
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281403046.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281403046.png){: loading=lazy width=444 height=243 }
 
 解多种情况（具体数值）的适合用叠加定理
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281403807.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281403807.png){: loading=lazy width=1141 height=692 }
 
 对于不变的部分，当成一个量就可以了。讲起来比较复杂但是列式的时候非常简单，就把独立源的都写进去就行。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281405981.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281405981.png){: loading=lazy width=1117 height=575 }
 
 反正遇到这种黑盒子的未知内部结构的，一般就是要用线性叠加定理了，然后往往还要和替代定理结合起来用。
 
@@ -541,33 +541,33 @@ Y-Δ变换通常用来解决不平衡电桥，改变它的形状从而让电路�
 
 对于简单电路，替代定理容易破坏唯一性，比如出现电压源的并联会出现无穷多解，因此不允许出现电压源并联和电流源串联的情况。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281431161.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281431161.png){: loading=lazy width=1072 height=452 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281433262.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281433262.png){: loading=lazy width=967 height=363 }
 
 已知比例的适合用替代定理。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281438384.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281438384.png){: loading=lazy width=1100 height=755 }
 
 这里是以1，左下0.5，右上0.5为树列了以1，0.5，0.5，0.5为主回路的回路电流方程。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281444592.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281444592.png){: loading=lazy width=1026 height=453 }
 
 Uab是Rx两端的电压，用广义KVL列了，要求Rx就要求它两段的电压比电流。感觉这道题并没能体现替代定理的作用，你就直接列回路电流方程也是能解出来的，感觉不太恰当。替代定理还是和叠加定理合起来用才比较有用。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281445715.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281445715.png){: loading=lazy width=1101 height=390 }
 
 先把有源一端口和RL都用电流源等效。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510031941854.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510031941854.png){: loading=lazy width=1096 height=599 }
 
 然后根据叠加原理，分别分析单个独立源作用，别的独立源置零的时候RL两端的电压，加起来就是最终的电压。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281445450.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281445450.png){: loading=lazy width=598 height=620 }
 
 还有一类很常见的多端口黑盒子给你几种情况的电压电流，要你求另一种情况的题目，可以把变化的电阻用独立源替代（可以是电压源也可以是电流源），然后用叠加定理求解
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281451657.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281451657.png){: loading=lazy width=819 height=434 }
 
 I2=g1US+g2U1，用两个方程解出g1和g2，然后就直接求U1了
 
@@ -579,7 +579,7 @@ I2=g1US+g2U1，用两个方程解出g1和g2，然后就直接求U1了
 
 举个例外的例子
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509301439676.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509301439676.png){: loading=lazy width=800 height=469 }
 
 对左边网孔列KVL
 
@@ -611,23 +611,23 @@ I1(R1+R2)+(I1+βI1)R3=US，已知所有量则可以求出I1。
 
 ##### 加压求流法和加流求压法
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281518746.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281518746.png){: loading=lazy width=1082 height=642 }
 
 等效的电压就开路得到了。然后这种方法要先把内部的独立源置零
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281523679.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281523679.png){: loading=lazy width=1125 height=691 }
 
 用了节点电压法Uc
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281523254.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281523254.png){: loading=lazy width=1033 height=669 }
 
 其实除了开路电路法和加压求流加流求压法，如果把要等效的部分和一个电阻串联，然后得到这个电阻的两个阻值时的电压和电流，那么也可以列两个方程求出Ud和Rd，这就是由伏安特性得到的。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281530925.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281530925.png){: loading=lazy width=1123 height=672 }
 
 把上面那条当作自然等位点断掉了，这样就不是三端钮而是二端钮了。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510032040748.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510032040748.png){: loading=lazy width=844 height=555 }
 
 首先分析左边那块的戴维宁等效电压和等效电阻，没有考虑右边的东西，得到Ub和Rb
 
@@ -635,13 +635,13 @@ I1(R1+R2)+(I1+βI1)R3=US，已知所有量则可以求出I1。
 
 有受控源的无源一端口网络，不能用电阻串并联规律来搞，只能用短路或者加压求流加流求压法求等效电阻。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281538960.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281538960.png){: loading=lazy width=1152 height=670 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281538445.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281538445.png){: loading=lazy width=1101 height=661 }
 
 含有受控源的有源一端口，尽量把控制量放在同一侧，求等效的时候控制量在另一边会比较麻烦，需要你改变受控量，重新表示受控量。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281544619.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281544619.png){: loading=lazy width=1093 height=782 }
 
 左边将ab开路，第一个式子是对左边网孔列KVL，I是左边网孔的电流，2Uab是因为Uab=1.5U1，那么3U1就是2Uab
 
@@ -651,17 +651,17 @@ I1(R1+R2)+(I1+βI1)R3=US，已知所有量则可以求出I1。
 
 如果给了一端口网络的伏安特性曲线，如果是直线，直接就能进行戴维宁等效，有些时候还会出现Us和R为负的情况
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510101015461.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510101015461.png){: loading=lazy width=558 height=521 }
 
 不过前提是在U, I是非关联参考方向的时候，如果改了方向，那么结论就不一样。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281546885.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509281546885.png){: loading=lazy width=1113 height=736 }
 
 供电网络确定的时候，可以等效为电压源和电阻串联，那么如果要问负载多少的时候功率最大，就是当负载和电阻一样的时候就是最大的，这个是之前的结论。
 
 当负载参数固定，它的电流或电压最大的时候，它的功率最大
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509301340224.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509301340224.png){: loading=lazy width=1126 height=758 }
 
 首先把K以右那部分的给等效，再把除了RL以外的部分都等效，根据最大功率得到等效电阻。然后再根据这个第二层等效的关系，求出N的等效，最后就分析只剩下N和RL的情况了。
 
@@ -675,17 +675,17 @@ I1(R1+R2)+(I1+βI1)R3=US，已知所有量则可以求出I1。
 
 含受控源的时候，等效电阻用开路电压/短路电流来求。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509301355100.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509301355100.png){: loading=lazy width=1068 height=745 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509301356030.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509301356030.png){: loading=lazy width=859 height=684 }
 
 问到最小功率的时候，就认为电压或电流为0
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509301407139.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509301407139.png){: loading=lazy width=787 height=432 }
 
 第一第二问简单，第三问要用到替代定理和线性叠加，首先把R替换为电压源，然后呢认为由U和Is确定U2，用两个方程求出当U2=0时的U，然后再回到戴维宁等效的部分然后再求出R
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509301420601.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509301420601.png){: loading=lazy width=1221 height=358 }
 
 法一：
 
@@ -709,7 +709,7 @@ I2=βI1+IA
 
 我在自己探索的时候遇到了问题，因为我总是把R当成一个整体，而没有分成R和ΔR，这就导致我如果要列线性叠加以及戴维宁等效的时候会遇到困难，会遇到多一个变量的情况，这就不好了。因此收获的启示是，只对于变化的那部分来做替换，至于已经不变的部分，就不要管它了。
 
-![c02cd37eb6706e7cd49bc3b14cf0f7e.jpg](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509301433893.jpg)
+![c02cd37eb6706e7cd49bc3b14cf0f7e.jpg](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509301433893.jpg){: loading=lazy width=1920 height=1080 }
 
 可以看到对于戴维宁等效那部分，其实做一下倒数的变换，然后把R和Rd当成整体来处理，还是可以解决I1的，但是如果要处理I2的时候，g还会和10单独乘，然后还有一个gR，这就搞出来三个东西，没法解了
 
@@ -721,25 +721,25 @@ I2=βI1+IA
 
 适用于集总参数模型，因为完全用的KVL，KCL
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510021933478.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510021933478.png){: loading=lazy width=1204 height=252 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510021933936.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510021933936.png){: loading=lazy width=1215 height=391 }
 
 注意所有的都要选为关联参考方向，这就意味着对于有源的支路，和我们平时用的就不一样，需要转变为关联的。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509301448987.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509301448987.png){: loading=lazy width=1127 height=700 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509301452017.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509301452017.png){: loading=lazy width=1106 height=669 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509301455785.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509301455785.png){: loading=lazy width=834 height=476 }
 
 用特勒根定理的时候，开路和短路都可以视为支路。同一个电路的两种工作状态，要想到特勒根定理
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509301510687.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509301510687.png){: loading=lazy width=1035 height=426 }
 
 这题没法全用戴维宁等效，因为开路的话，对于Ud和Rd是无法提供第二条方程的
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509301513130.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509301513130.png){: loading=lazy width=1086 height=800 }
 
 这里乘的是-2是因为这里选参考方向的时候，都是非关联的，但是列特勒根的时候要换成关联的，所以也就得要加负号了
 
@@ -747,31 +747,31 @@ I2=βI1+IA
 
 用特勒根定理的好处是，得到了U2-hat就相当于得到了开路电压，也就是戴维宁等效电压，然后之后就再代回第一个条件的情况就能解出等效电阻。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509301523724.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202509301523724.png){: loading=lazy width=807 height=626 }
 
 还有一道题
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510101028748.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510101028748.png){: loading=lazy width=794 height=264 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510101028418.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510101028418.png){: loading=lazy width=732 height=482 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510101031199.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510101031199.png){: loading=lazy width=841 height=567 }
 
 ##### 互易定理
 
 互易定理适用于线性无源（无独立源也无受控源）二端口网络的电压电流关系
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510021942318.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510021942318.png){: loading=lazy width=765 height=202 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510021942972.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510021942972.png){: loading=lazy width=422 height=75 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510051437095.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510051437095.png){: loading=lazy width=1231 height=142 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510051437849.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510051437849.png){: loading=lazy width=906 height=300 }
 
 这题看起来很抽象，但其实就是一个特勒根定理的事情，虽然看起来a的支路少一个，但是开路也算支路，所以直接列就行。在列的时候，电流因为有两条路，所以记得加起来，而电压是共用同一个的
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510051439181.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202510051439181.png){: loading=lazy width=751 height=352 }
 
 之后就直接用U2-hat ×IRL表示出功率，是一个二次函数，直接求极值。
 

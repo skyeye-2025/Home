@@ -78,13 +78,13 @@ $u_C(0^+)=u_C(0^-)$
 
 不适用和适用电容换路定则的电路举例：
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511072040318.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511072040318.png){: loading=lazy width=591 height=608 }
 
 $i_L(0^+)=i_L(0^-)$
 
 适用电感换路定则的电路：无冲激激励且换路后电路中不存在纯电感割集（广义节点）或电感和理想电流源组成的广义节点。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511121644248.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511121644248.png){: loading=lazy width=715 height=607 }
 
 ## 初值计算
 
@@ -109,21 +109,21 @@ $$
 
 ### 常态初值
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041407714.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041407714.png){: loading=lazy width=1111 height=695 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041408487.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041408487.png){: loading=lazy width=1160 height=701 }
 
 注意它们的单位，不是普通的V和A而是带个/s
 
 此时不能用阻抗，只能用基础的瞬时值KVLKCL，和欧姆定律，和元件特性
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041417415.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041417415.png){: loading=lazy width=1122 height=785 }
 
 这里指明了不用求微分方程全解的一个思路，就是还是要列KVL然后求导，不过这些导数都代0+时的值。由于你前面都已经算过了，除了待求量其他都知道，所以直接带进去就能求出来。注意这里不是前面经过替换的了，而是正儿八经的微分方程了。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041424908.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041424908.png){: loading=lazy width=834 height=511 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041425426.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041425426.png){: loading=lazy width=784 height=531 }
 
 ### 跳变初值（奇异初值）
 
@@ -135,13 +135,13 @@ $$
 
 只有一个电容的时候不可能出现跳变初值
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041429891.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041429891.png){: loading=lazy width=1163 height=788 }
 
 这里不可能满足uc前后一样，因为如果这样的话就不满足KVL，所以必须跳变到满足KVL。不过有时也可以不跳变，比如此时已经满足KVL，那就不跳变
 
 最终都是要解二元一次方程，已经有了一个uc的方程，接下来再来一个，用KCL列
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041433329.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041433329.png){: loading=lazy width=1200 height=711 }
 
 这个第二个方程本质上是电荷守恒，$\sum q(0^+)=\sum q(0^-), \sum q=(C_2U_{C2}-C_1U_{C1})$
 
@@ -149,29 +149,29 @@ $$
 
 为什么是相减啊？因为KCL列的时候一个出一个进，你选的列KCL的那个点在两个电容中间
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071127227.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071127227.png){: loading=lazy width=884 height=597 }
 
 这里是+，因为第二个方程本质上是KCL，i=iC1+iC2=C1duc1/dt+C2duc2/dt，i是有限值，从0-到0+积分之后就没有了。
 
 除了电容和电压源的串联构成的奇异回路，还有电感和电感并联构成的奇异回路
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041438210.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041438210.png){: loading=lazy width=1188 height=828 }
 
 初值不满足KCL，所以先用KCL写出第一个约束方程，第二个方程由KVL积分得到。
 
 你可能会问，这里明明不是纯电感割集啊，电感所在支路上有R啊，但是问题是R它没法参与电流的控制，是电感在控制电流。只要电感的电流关系无法满足KCL，他就不得不跳变，和有没有电阻没关系。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041441483.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041441483.png){: loading=lazy width=1186 height=781 }
 
 新方程本质上是磁链守恒，$\sum \Psi(0^+)=\sum \Psi(0^-), \sum \Psi=(L_2i_{L2}-L_1i_{L1})$
 
 相减是因为KVL的时候环路列KVL的时候一个是顺着I的一个是逆着I的
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071135043.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071135043.png){: loading=lazy width=843 height=575 }
 
 这里是+，因为本质上是KVL，两个的u是同向的，其他是有限值就没了
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511111446740.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511111446740.png){: loading=lazy width=894 height=290 }
 
 解释终值。
 
@@ -210,7 +210,7 @@ $$
 
 ### 微分方程求解
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511072136433.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511072136433.png){: loading=lazy width=326 height=171 }
 
 由KVL可得
 
@@ -258,7 +258,7 @@ $$
 
 过渡过程里面有个说法是“经过很长时间”，实际上是经过3到5个τ的意思，因为经过3到5个τ之后，暂态分量已经到了可以忽略的程度，认为只剩下稳态分量。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041548547.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041548547.png){: loading=lazy width=1103 height=680 }
 
 ### 三要素法
 
@@ -282,57 +282,57 @@ s用等效变换的方法求，需要对C或L以外的电路用戴维宁等效�
 
 ### 例题
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041517400.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041517400.png){: loading=lazy width=1157 height=717 }
 
 电感元件不能轻易掉电，因为如果掉电iL发生跳变，UL就会无穷大。为了防止这种情况，需要在V两端并联一个续流二极管，续流二极管的电阻很小，这样并联之后电阻还是很小，电压表上的电压就很小了。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041525614.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041525614.png){: loading=lazy width=834 height=548 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041525609.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041525609.png){: loading=lazy width=710 height=419 }
 
 其实就是把i(t)求出来然后带入约束条件
 
 来一个相量的例子
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041539836.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041539836.png){: loading=lazy width=824 height=557 }
 
 这里没有用有效值而是用最大值来算了，所以就没有加根号二
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041542265.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041542265.png){: loading=lazy width=745 height=508 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041544462.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511041544462.png){: loading=lazy width=755 height=547 }
 
 过电压过电流就是比稳态的时候更大的电压和电流
 
 然后下面这个例题就是最普通的求uC(t)
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071010506.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071010506.png){: loading=lazy width=974 height=674 }
 
 先写出公式，然后用换路定则和先前的知识求各个参数就行。
 
 来一个正弦交流的普通的例子
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071015738.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071015738.png){: loading=lazy width=929 height=640 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071015056.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071015056.png){: loading=lazy width=1019 height=664 }
 
 注意这里都要把相量换回瞬时值再带入三要素法的公式
 
 含受控源的需要用戴维宁等效求等效电压等效电阻，进而求出稳态分量
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071020846.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071020846.png){: loading=lazy width=997 height=636 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071020493.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071020493.png){: loading=lazy width=1004 height=687 }
 
 这里的iL2∞就是稳态解，所以对于含受控源的也是可以这样搞的，将电感或电容之外的给等效了就好
 
 下面来一题比较常见的，分了两个电路然后用受控源关联的情况，这种比较麻烦，需要都把全解解出来。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071028370.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071028370.png){: loading=lazy width=1014 height=633 }
 
 打叉是因为右边那个电路的激励是0.2uC，是一个指数衰减的东西，不是直流或正弦交流，像分析那些那样直接得到稳态解，而是需要列微分方程。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071032873.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071032873.png){: loading=lazy width=1012 height=658 }
 
 这里要用到解非齐次微分方程求特解的办法，如果非齐次项是这样一个常数加上Ae\^st的，那么就可以设特解为A+Be\^st，然后带入方程求出特解就可以了。
 
@@ -342,7 +342,7 @@ s用等效变换的方法求，需要对C或L以外的电路用戴维宁等效�
 
 再来一个零状态线性零输入线性的题目。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071054011.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071054011.png){: loading=lazy width=833 height=238 }
 
 首先套通式$i_{LP}(t)+(i_L(0+)-i_{LP}(0+))e^{st}$，显然$i_{LP}(t)=4$，$i_L(0+)=1$，s=-2.5，其中$i_L(0+)$和s与激励无关。
 
@@ -350,7 +350,7 @@ s用等效变换的方法求，需要对C或L以外的电路用戴维宁等效�
 
 然后第一问就是把$i_L(0+)$变成2，第二问就是把$i_{LP}(t)$变成12，第三问就是把前面两问的变化都用到了。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511111452003.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511111452003.png){: loading=lazy width=878 height=328 }
 
 这题的us不能用三要素法求，这两边断开之后虽然两边分别都是一阶电路，但是很明显这个s并不能简单地说是哪一侧的结果。
 
@@ -364,9 +364,9 @@ s用等效变换的方法求，需要对C或L以外的电路用戴维宁等效�
 
 求矩形脉冲的响应，可以分成两段的叠加
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071059182.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071059182.png){: loading=lazy width=1095 height=719 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071100031.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071100031.png){: loading=lazy width=1186 height=765 }
 
 用到零状态响应的齐次性（倍数），可加性（叠加），时不变性（平移）
 
@@ -376,11 +376,11 @@ s用等效变换的方法求，需要对C或L以外的电路用戴维宁等效�
 
 单位冲激响应提供了无穷大电源，使得电容电压和电感电流可以跳变，从0-到0+完成充电，然后在0+之后，就是一个零输入响应。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071107918.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071107918.png){: loading=lazy width=1156 height=717 }
 
 积分里，因为uc是有限值，所以积分就没了
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071108758.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071108758.png){: loading=lazy width=1126 height=817 }
 
 上面得到的t>0时的表达式求导，只能体现i大于0时的情况，无法体现跳变的原因。为了体现跳变的原因，必须把u(t)补上一个l(t)，这样你求导的时候就也要考虑对l(t)的求导。
 
@@ -388,7 +388,7 @@ s用等效变换的方法求，需要对C或L以外的电路用戴维宁等效�
 
 单位冲激响应可以用单位阶跃响应求导得到，实际求单位冲激响应的时候更多是这样得到的。注意单位阶跃响应要写完整，包含l(t)，这样求导之后才能有δ(t)
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071119134.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071119134.png){: loading=lazy width=1098 height=795 }
 
 这里由于δ(t)前面的在0处的值为0，所以就没了
 
@@ -398,19 +398,19 @@ s用等效变换的方法求，需要对C或L以外的电路用戴维宁等效�
 
 用两个例子来说明奇异电路内部的过程
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071127227.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071127227.png){: loading=lazy width=884 height=597 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071130677.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071130677.png){: loading=lazy width=760 height=563 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071130558.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071130558.png){: loading=lazy width=828 height=591 }
 
 由此可见，对于C1和C2所在支路是存在电流的冲激响应的，但是它们合起来之后总的回路电流是没有冲激响应的
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071135043.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071135043.png){: loading=lazy width=843 height=575 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071135759.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071135759.png){: loading=lazy width=862 height=582 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071135382.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511071135382.png){: loading=lazy width=843 height=601 }
 
 ## 二阶电路分析
 
@@ -420,7 +420,7 @@ s用等效变换的方法求，需要对C或L以外的电路用戴维宁等效�
 
 ### 微分方程求解
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511111328956.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511111328956.png){: loading=lazy width=443 height=298 }
 
 由KVL可得
 
@@ -463,7 +463,7 @@ $$
 
 如果$u_C(0+)=U_0, i(0+)=0$，图象是这样的
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511111356489.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511111356489.png){: loading=lazy width=613 height=436 }
 
 里面u_L的零点，i的极小值，和u_C的拐点的t在同一个位置t1，u_L的极大值对应的t2恰为2t1
 
@@ -504,7 +504,7 @@ $$
 
 如果$u_C(0+)=U_0, i(0+)=0$，图象是这样的
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511111421617.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511111421617.png){: loading=lazy width=632 height=472 }
 
 这是一个阻尼振荡，u_C到极值时，i为0。i到极值时uL为0。b越大衰减越快。如果L和C一定，R增大，那么ωd减小，周期增大。如果R增大到ωd=0，那么就是一个衰减了，没有周期振荡了。如果R变成0，那么b就是0，是一个无阻尼振荡。
 
@@ -529,19 +529,19 @@ $$
 
 二阶电路没有三要素法，就是纯粹解微分方程，代初值条件解待定系数
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511111512976.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511111512976.png){: loading=lazy width=851 height=681 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511111512756.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511111512756.png){: loading=lazy width=896 height=784 }
 
 步骤很统一，没有什么变化。电路期末考试的时候，为了计算的容易，激励只会给直流激励
 
 列方程的时候务必要注意有没有列错，注意参考方向，以及支路之间的电流关系要判断清楚，很容易列错。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511121648714.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511121648714.png){: loading=lazy width=461 height=313 }
 
 比如这个电路，一开始我误以为75Ω上也是i，但是这里其实75Ω被短路了
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511121649548.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202511121649548.png){: loading=lazy width=386 height=288 }
 
 这个题，KVL我列的时候没有出问题，但是写元件特性的时候我还是机械地写了iL=Cduc/dt，但是这里电流电压是非关联的，应该是iL=-Cduc/dt
 

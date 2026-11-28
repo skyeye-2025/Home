@@ -8,7 +8,7 @@ Discrete fourier series
 
 傅里叶级数FS是从连续x(t)到离散$a_k$，连续时间傅里叶变换是从连续x(t)到连续X(jω)，离散时间傅里叶变换是从离散x\[n\]到连续$X(e^{j\omega})$，还差一个就是从离散x\[n]到离散$a_k$的离散信号傅里叶级数。之所以要引入离散信号傅里叶级数是因为计算机只能处理离散的数据
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021614667.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021614667.png){: loading=lazy width=803 height=985 }
 
 离散对应周期，比如傅里叶级数a_k是离散的，对应x(t)是周期的，而离散时间傅里叶变换的x\[n]是离散的，对应$X(e^{j\omega})$是周期的
 
@@ -26,7 +26,7 @@ $$
 
 是在用$e^{\large{j\frac {2\pi} N nk}}$作为基底来表示，而这个东西显然关于N是周期的，而它表示出来的x\[n]，也是以N为周期的
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021626071.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021626071.png){: loading=lazy width=692 height=520 }
 
 ### FFT
 
@@ -34,7 +34,7 @@ FFT是用来加速DFS求值的一种算法，时间复杂度为O(NlogN)，比直
 
 一个n-1次多项式f(x)可以用n个不同的点来表示，如(x_1, f(x_1)), ..., (x_n, f(x_n))，这n个点可以任选，我们希望以最快的速度得到这n个点的函数值。一个一个带入在小的集合上有用，但时间复杂度较高。为了加速，我们引入FFT。FFT的思想是，将多项式按奇偶项分成子多项式，对子多项式可以继续往下分，直到分到最底层只有两项的多项式c0+c1x。随后只需要直接代入1和-1这两个点得到值，然后经过系数的组合得到4项的多项式在1，j，-1, -j的值，然后继续往上表示8项的，直到把最顶层的都表示出来，于是就可以得到原来的所有的点的函数值。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021631880.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021631880.png){: loading=lazy width=775 height=416 }
 
 这是表示FFT算法的蝴蝶图，通过底层的求值经过组合得到a_k
 
@@ -70,7 +70,7 @@ $$
 
 因为FFT算法比较快（对于大的数据计算而言），可以利用FFT来计算线性卷积。长度为L1和L2的序列做线性卷积的长度是L1+L2-1。第一步得要补0成长度为L1+L2-1的序列，因为循环卷积的长度和原来两个的长度是相同的。前面(1,2,3,4)卷积(1,0,2,1)的例子卷积完长度是7，于是需要补成(1,2,3,4,0,0,0)卷积(1,0,2,1,0,0,0)做圆周卷积，得到的结果就和线性卷积一样了。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021651201.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021651201.png){: loading=lazy width=757 height=372 }
 
 对于人来说求正变换和反变换很慢，但是对计算机来说在大的数据上很快（相比直接线性卷积）。你在考试肯定还是用普通的卷积求法。
 
@@ -80,7 +80,7 @@ $$
 
 采样就是从连续信号中等间隔地记录值
 
-![Snipaste_2026-07-02_16-59-14.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021659444.png)
+![Snipaste_2026-07-02_16-59-14.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021659444.png){: loading=lazy width=787 height=209 }
 
 $$
 x[n]=x(nT)
@@ -90,17 +90,17 @@ $$
 
 显然采样频率ωs越大，就越容易还原信号，因为采样频率大了那T就小了，采的点就越密集，获取的信息就越多
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021903351.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021903351.png){: loading=lazy width=796 height=483 }
 
 一个采样的结果可以还原出不同的可能性，比如14pi的情况就是比4pi的多一个周期的
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021903487.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021903487.png){: loading=lazy width=779 height=576 }
 
 本质上是2kpi n无法分辨，在ω_M的表达式里2pi/T就是ω_s
 
 务必注意从采样信号还原原来的信号有多解
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021904442.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021904442.png){: loading=lazy width=787 height=509 }
 
 带公式，x\[n]=x(nT)那一步不用操心，照常带进去就行，关键是题目给你的现成的表达式是要带2knpi的，这里不可以用2kpi不带n，这样是有问题的。为什么？题目要求寻找T使得sin(2000pi nT)=sin(npi/5+2kpi)，假设k任取，那么你得到的T=1/10000+k/1000n。但T是一个和n无关的东西，所以必须要把这个n约掉，所以要用nk，这样就剩下k/1000
 
@@ -108,7 +108,7 @@ $$
 
 采样定理的证明需要全部记住
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021904694.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021904694.png){: loading=lazy width=793 height=358 }
 
 核心就是这三张图，要对其中的表达式也要很清楚。注意这里冲激串采样的ω和序列采样的ω不是同一个ω，冲激串采样的那个ω是模拟角频率，还是对应现实频率，但是序列采样的那个ω是数字角频率，或者说归一化角频率
 
@@ -116,17 +116,17 @@ $$
 
 先推导第二张图
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021904626.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021904626.png){: loading=lazy width=779 height=235 }
 
 p(t)就是连续时间傅里叶变换最后那里讲到的周期冲激串，如果还记得的话就知道P(jω)是高度为2pi/T，间隔为ω0的周期函数了（间隔ω0对应时域的冲激串间隔T），这里T是$2\pi/\omega_s$，所以P(jω)间隔为ω_s
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021905717.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021905717.png){: loading=lazy width=769 height=331 }
 
 然后卷积就简单了，对δ卷积相当于复制一份，于是就可以画出②里右边的样子了。当然还配合了X(jω)的形状，如果①的变换是那样的话那②的图象就是画出来的那样
 
 接下来看③的证明，主要是证明x\[n]的$X(e^{j\omega})=X_p(j\frac \omega T)$，这里只看变量ω变成了ω/T，也就是横坐标扩成了原来的T倍
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021905710.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021905710.png){: loading=lazy width=1317 height=398 }
 
 到这一步之后$X_p$里的ω换成ω/T，最终的表达式就一样了
 
@@ -136,7 +136,7 @@ p(t)就是连续时间傅里叶变换最后那里讲到的周期冲激串，如�
 
 我发现了一件惊人的事情，原来x\[n]序列和间隔为1高度为原来采样结果的冲激串的频域是相同的，只是一个用ω，一个用Ω
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021906244.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021906244.png){: loading=lazy width=1194 height=839 }
 
 用间隔为1的冲激串进行采样之后做CTFT
 
@@ -148,13 +148,13 @@ $$ X(e^{j\Omega}) = \sum_{n=-\infty}^{\infty} x[n]e^{-j\Omega n} $$
 
 可以看出，其实和CTFT表达式一样，只是自变量换了
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021910383.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021910383.png){: loading=lazy width=987 height=732 }
 
 所以采样定理可以解决DTFT正变换的问题，可以把它变成对连续时域进行T=1采样得到的结果，于是你直接对时域相同表达式求CTFT之后直接把CTFT的按2pi混叠即可，没有任何其他的变化，因为此处的T=1，所以1/T=1，所以高度方面不需要调整，只需要注意自变量从模拟角频率
 
 现在根据这个图再去看采样定理，想要表达的意思就是②里面的频域的那些是分开的，不发生混叠，才可以恢复原来的信号。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021911050.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021911050.png){: loading=lazy width=358 height=243 }
 
 $\omega_s-\omega_M>\omega_M$，也就是$\omega_s>2\omega_M$，就是采样定理提到的条件
 
@@ -164,23 +164,23 @@ $\omega_s-\omega_M>\omega_M$，也就是$\omega_s>2\omega_M$，就是采样定�
 
 接下来讲怎么通过采样还原原来的信号，公式叫做内插公式，所谓内插就是把离散的补全成连续的。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021912412.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021912412.png){: loading=lazy width=766 height=444 }
 
 他这里从xp(t)开始推，然后把δ给弄到卷积那里去了，然后把x(nT)替换成x\[n]
 
 这种形式的叫做低通内插，事实上如果X(jω)是另一种形式也可以得到相同的Xp(jω)
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021914607.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021914607.png){: loading=lazy width=1145 height=367 }
 
 在这种情况下想要还原，需要用另一个滤波器
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021914502.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021914502.png){: loading=lazy width=1309 height=788 }
 
 这种还原方式叫做带通内插
 
 在这里科普滤波器的四种类型
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021914987.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021914987.png){: loading=lazy width=978 height=548 }
 
 低通和高通，带通和带阻是相反的关系，如果看成digital的，只有0和1的话
 
@@ -190,7 +190,7 @@ $\omega_s-\omega_M>\omega_M$，也就是$\omega_s>2\omega_M$，就是采样定�
 
 本质上是冲激响应不变法设计数字滤波器以及信号重建
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021932237.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021932237.png){: loading=lazy width=1291 height=636 }
 
 模拟系统里，x(t)经过系统和h(t)卷积得到y(t)。现在我希望把x(t)间隔T采样得到的序列x\[n]送入离散系统和h\[n]卷积，并保证卷积后的结果y\[n]就是模拟系统里y(t)间隔T采样的结果，问题就是这个h\[n]怎么设计，它和h(t)的关系
 
@@ -210,7 +210,7 @@ $\omega_s-\omega_M>\omega_M$，也就是$\omega_s>2\omega_M$，就是采样定�
 
 接下来要证明为什么是hd\[n]=Th(nT)，为什么要乘以T
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021932129.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021932129.png){: loading=lazy width=1147 height=543 }
 
 这里展示了采样前后傅里叶变换的图象差异，并根据$X(e^{j\omega})$和$Y(e^{j\omega})$的图象反推$Hd(e^{j\omega})$的图象
 
@@ -218,7 +218,7 @@ $\omega_s-\omega_M>\omega_M$，也就是$\omega_s>2\omega_M$，就是采样定�
 
 接下来展示怎么设计
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021933377.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021933377.png){: loading=lazy width=1294 height=769 }
 
 注意数字微分器这个无法用Th(nT)得到，因为微分它本来就有δ'(t)，无法采样，这也说明其实上面两个路径并不完全等价，仅有部分时候可以混用。
 
@@ -256,51 +256,51 @@ $$
 
 ### 采样例题
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021944178.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021944178.png){: loading=lazy width=1315 height=584 }
 
 遇到这样的题，先根据周期冲激串确定采样周期和ωs，这里xs就是前面采样重点图里面的xp，xs=x(t)δT(t)
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021944951.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021944951.png){: loading=lazy width=1297 height=657 }
 
 第一题直接套结论，第二题需要小心，因为这是冲激函数而不是普通的，所以它的高度会随放缩变化，容易错，第三题就直接跳过了
 
 在满足采样定理的时候（无混叠），可以直接从采样序列x\[n]的频谱还原x(t)的频谱，就取一个周期内的然后进行合适的横纵坐标缩放
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021945854.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021945854.png){: loading=lazy width=1290 height=604 }
 
 一道比较特别的题目
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021946549.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021946549.png){: loading=lazy width=1204 height=462 }
 
 涉及到能量需要想到帕斯瓦尔定理，出现x\[n]=x(nT)需要想到采样定理。这里首先通过直观理解，猜出可能可以通过采样信号的长乘宽来估算连续信号的能量
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021947184.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021947184.png){: loading=lazy width=1254 height=889 }
 
 这里需要猜出条件是满足采样定理的条件，然后从离散那里开始，先用了离散的帕斯瓦尔定理把x\[n]的能量转到频率部分，然后根据x\[n]的频谱和x(t)频谱的关系，改成对X(jω)的积分，最后再用连续帕斯瓦尔定理转到连续信号的能量
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021947886.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021947886.png){: loading=lazy width=1311 height=167 }
 
 这一题求出差分方程的H之后直接把e\^{jω}换成e\^{jωT}即可。注意一开始的ω是数字角频率，换掉之后的ω是模拟角频率。其实就是前面说的冲激响应不变法的频域变换现在换成从H(e^{jω})回到H(jω)而已，所以就是把ω换成ωT。凡是从数字设计模拟或者从模拟设计数字都是这样。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021948681.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607021948681.png){: loading=lazy width=1142 height=634 }
 
 这个是冲激串采样，和序列采样不一样。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022003376.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022003376.png){: loading=lazy width=1112 height=745 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022003468.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022003468.png){: loading=lazy width=1154 height=792 }
 
 ### 从采样看各个变换的关系
 
 集大成的图，如果能理解以下几张图，那么信号与系统就算是理解充分了，如果能自己画出来，那就意味着充分熟悉。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042134511.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042134511.png){: loading=lazy width=1405 height=715 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042132117.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042132117.png){: loading=lazy width=1320 height=649 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042131214.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042131214.png){: loading=lazy width=1226 height=671 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042216312.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042216312.png){: loading=lazy width=1223 height=662 }
 
 这个图我考前自己画的
 
@@ -340,7 +340,7 @@ $$
 
 解释一下，这里的积分限其实是复平面里的一条竖线
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022004230.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022004230.png){: loading=lazy width=446 height=416 }
 
 在这条线上积分，也就是说拉普拉斯变换的基函数其实是$e^{st}=e^{\sigma t+j\omega t}$，那这里的σ究竟是多少，事实上σ是任取的，σ取0那就是在用$e^{j\omega t}$做基函数，这就是傅里叶变换，σ取1那就是用$e^{t+j\omega t}$做基函数。不管σ取哪个，用逆变换公式变换回去都能得到x(t)。
 
@@ -371,7 +371,7 @@ $$
 
 然后反变换就比较麻烦了，要分类讨论，因为同一个1/(s+a)可以反变换成两种不同的形式，对应收敛域不同
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022005167.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022005167.png){: loading=lazy width=1307 height=406 }
 
 
 ### 收敛域性质
@@ -384,7 +384,7 @@ $$
 
 如果把刚刚那道题改一下，改成因果信号x(t)，那答案就只有一个，因为因果信号一定是右边信号
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022005630.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022005630.png){: loading=lazy width=1310 height=469 }
 
 左边信号的收敛域在最左边极点的左边
 
@@ -396,9 +396,9 @@ $$
 
 这题有意思，只看收敛域
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022007951.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022007951.png){: loading=lazy width=1309 height=76 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022007208.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022007208.png){: loading=lazy width=1206 height=386 }
 
 我总结一下通过看零极点和收敛域来判断性质
 
@@ -460,13 +460,13 @@ $$
 
 我先说一下收敛域，把x(t)到X(s)的收敛域设为R，而频移性质会导致新的收敛域会移动a的实部，比如a=1那收敛域就右移1。举个具体的例子，$e^{-t}u(t)\to \dfrac 1 {s+1}, u(t)\to \dfrac 1 {s}$，这里就是把s变成了s-1，于是时域乘以$e^t$，而收敛域从Re(s)>-1变成Re(s)>0，右移了1
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022009139.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022009139.png){: loading=lazy width=877 height=444 }
 
 注意这个收敛域的变化，我觉得不应该把R当成集合而是应当当成σ轴上的那个值，毕竟收敛域都是带状的，所以只需要用实轴上交点的值来表达就行。那aR其实也就是把原来的点的值变成a倍。
 
 时域微分
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022009153.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022009153.png){: loading=lazy width=902 height=624 }
 
 把jω替换为s，收敛域可能扩大
 
@@ -474,7 +474,7 @@ $$
 
 频域微分
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022010164.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022010164.png){: loading=lazy width=816 height=583 }
 
 其实还是和傅里叶变换一样的，把傅里叶变换那里的dω改成djω，配一下，把负号放到左边就和拉普拉斯变换一样了
 
@@ -486,7 +486,7 @@ $$
 
 初值和终值定理，注意这只针对因果信号
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022010399.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022010399.png){: loading=lazy width=857 height=396 }
 
 用复变那边的笔记来简单记录一下
 
@@ -523,25 +523,25 @@ $$
 
 其余的不改变收敛域
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022011421.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022011421.png){: loading=lazy width=1306 height=130 }
 
 这道题在确定收敛域方面值得研究
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/20260702201144.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/20260702201144.png){: loading=lazy width=1123 height=823 }
 
 ### 周期信号的拉普拉斯变换
 
 对于单边周期信号，就是t>0部分是周期的，t<0没有值，有这样的结论
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022032316.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022032316.png){: loading=lazy width=1296 height=760 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022047881.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022047881.png){: loading=lazy width=1304 height=597 }
 
 先求出一个周期的拉普拉斯变换，然后套公式，把一个周期的收敛域和Re(s)>0做交集，像这里两个题目的一个周期内的拉普拉斯变换都是全s平面收敛的（第二个是因为这是时限信号），所以直接收敛域就是Re(s)>0
 
 事实上用傅里叶变换做也可以，用s=jω换一下
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022048933.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022048933.png){: loading=lazy width=1270 height=677 }
 
 ### 解常微分方程
 
@@ -579,17 +579,17 @@ $$
 
 如果带反馈，H要绕一点解出来
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022049476.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022049476.png){: loading=lazy width=1063 height=820 }
 
 我觉得应该用Y(s)=(X(s)-H2(s)Y(s))H1(s)这样更为直观
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022049568.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022049568.png){: loading=lazy width=1077 height=810 }
 
 这个想背就背，不背的话自己推我觉得也能推出来
 
 一种通用的求微分方程系统框图的方法
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022049901.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022049901.png){: loading=lazy width=1299 height=694 }
 
 这里用的是积分器来组合
 
@@ -597,7 +597,7 @@ $$
 
 这种叫做直接Ⅱ型框图
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022050229.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022050229.png){: loading=lazy width=1032 height=562 }
 
 加号是相加，中间那个是积分号，表达ω，ω'，ω''之间的关系，注意信号的流向，下面的ω'和ω都是中间往两边流，而ω''一直是从左往右。自己画的时候先画结构，再填系数，注意x, y分解成ω时ω的系数和x, y微分方程对应的不同，x, y的那个是a对应y，b对应x，但是x分解成ω，ω的系数是a的组合，而y是ω用b的组合
 
@@ -615,21 +615,21 @@ $$
 
 还有叫做串联型和并联型的
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022051199.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022051199.png){: loading=lazy width=1231 height=568 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022051462.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022051462.png){: loading=lazy width=1175 height=810 }
 
 这两种会读就行，不要求画。但是直接II型框图是要会画的，你直接背系数就行
 
 #### 解方程
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022052721.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022052721.png){: loading=lazy width=828 height=889 }
 
 第一类就直接写H和X，然后分式因式分解，不过最后这里我没看懂啊，怎么不考虑收敛域了。可能是因为这里都是微分运算，不改变收敛域，所以X的收敛域和Y的一样，所以就都用第一个表达式就行，因为Re(s)>-1这种形式的收敛域只能往右，不能往左，所以用不到第二个式子
 
 第一类给的x(t)是最简单的那种，第二类给的会奇怪一些，讲第二类之前先给一个定理
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022052749.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022052749.png){: loading=lazy width=837 height=544 }
 
 $$
 e^{s_0t}\ast h(t)\overset{\mathcal{L}}\longrightarrow H(s_0)e^{s_0t}
@@ -643,7 +643,7 @@ $$
 
 所以这种解法的本质就是，如果输入只是由若干分立的频率成分构成，就没有必要将其先经过拉普拉斯变换了，直接求相应的H(s0)然后相乘即可。不过注意这里的是只有对于整个时域都有定义的才能这么做，如果是带u(t)的那么它频率成分就不是单一的了
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022053516.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022053516.png){: loading=lazy width=838 height=567 }
 
 利用这个结论就可以做像这样的题，分成一个定义域R的和一个带u(t)的，分别做就行。在这里一个常数经过LTI系统仍然是常数是容易看出来的，因为它是常数那求导的项就都没了，最后得到i(t)=e(t)
 
@@ -675,27 +675,27 @@ $$
 
 零输入响应$y_{zi}(t)$和零状态响应$y_{zs}(t)$，这里的zi是zero-input，zs是zero-state
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022054808.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022054808.png){: loading=lazy width=998 height=441 }
 
 像这样有初值条件的题，就需要拆成零输入响应和零状态响应分别做
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022054202.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022054202.png){: loading=lazy width=1311 height=273 }
 
 注意零输入指的是t>0没有输入，但要考虑t<0的输入
 
 举之前一道题的例子
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022055220.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022055220.png){: loading=lazy width=908 height=532 }
 
 回到刚刚那道题，直接对整体做单边拉普拉斯变换就可以把全响应给求出来，根据变换后每一项的来源可以分开零输入响应和零状态响应，就不用求两次了
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022055126.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022055126.png){: loading=lazy width=1314 height=431 }
 
 逆变换例题
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022056612.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022056612.png){: loading=lazy width=778 height=869 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022057221.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022057221.png){: loading=lazy width=951 height=417 }
 
 我补充一个Insight，单位阶跃响应的各种求解方式
 
@@ -764,13 +764,13 @@ $$
 
 注意u\[-n-1]在0处为0，在负整数部分都是1
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022058995.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022058995.png){: loading=lazy width=1140 height=570 }
 
 这题就是拉普拉斯变换那道题的翻版了，有意思的是此时不是靠正负号来区分，而是一个是b一个是1/b
 
 对于cos(ω0n)u\[n]和sin的也是像拉普拉斯变换那样用重要公式搞出来，而不是用时移性质，这两个不用记忆，自己推就行
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022059838.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022059838.png){: loading=lazy width=1055 height=863 }
 
 ### 常用z变换
 
@@ -875,7 +875,7 @@ $$
 
 给一道很有挑战的题目
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022100417.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022100417.png){: loading=lazy width=1038 height=870 }
 
 我原来想的分解方法是分子提一个z然后就直接配凑，但是这里没有，所以需要补，这里我想的是两侧乘以z，那这样zX(z)就可以进行分解了，不过我还是遇到了困难
 
@@ -887,7 +887,7 @@ $$
 
 初值定理和终值定理，注意只针对因果信号
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022101876.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022101876.png){: loading=lazy width=1056 height=524 }
 
 注意这里和拉普拉斯变换那里形式不太一样。
 
@@ -897,7 +897,7 @@ $$
 
 第一种是用x和y的时域表达，注意这里和微分方程的含义很不一样，因为离散的本质上是经过采样的，两个采样的相减表达的含义就没那么直接了
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022102590.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022102590.png){: loading=lazy width=1154 height=536 }
 
 注意时移性质是多了一个$z^{-n_0}$
 
@@ -913,7 +913,7 @@ $$
 \end{align}
 $$
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022102229.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022102229.png){: loading=lazy width=1136 height=505 }
 
 系统框图中间那一条变成了延时器，D是delay
 
@@ -921,7 +921,7 @@ $$
 
 如果给的是n+2的，替换n也可以变成都是n-的样子
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022103976.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022103976.png){: loading=lazy width=983 height=331 }
 
 比如一开始虽然有n+2，但是替换n为n-2，方程仍然成立，转换成了我们喜欢的
 
@@ -931,36 +931,36 @@ D可以换成$z^{-1}$，因为延时变成n-1相当于z那里乘以$z^{-1}$
 
 第一类输入
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022104504.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022104504.png){: loading=lazy width=1066 height=493 }
 
 没说你就默认按因果的那个展开
 
 第二类输入就是可以拆成常数+若干u\[n]的，也是先介绍一个定理
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022105238.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022105238.png){: loading=lazy width=1108 height=623 }
 
 $$
 a^n\ast h[n]\overset{z}\longrightarrow H(a)a^n
 $$
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022104020.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022104020.png){: loading=lazy width=735 height=635 }
 
 
 然后也是和拉普拉斯变换那里类似有一个定理，注意稳定就是包含单位圆
 
 务必小心，此时收敛域是一个环，一部分要用u\[n]的展开，另一部分要用-u\[-n-1]展开
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022105698.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022105698.png){: loading=lazy width=973 height=642 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022106996.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022106996.png){: loading=lazy width=1296 height=345 }
 
 于是就分开算就行了，没什么技术含量。如果改成求零输入响应和零状态响应，就要拆成两个输入
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022106859.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022106859.png){: loading=lazy width=829 height=488 }
 
 再来一个分解的例子
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022107832.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022107832.png){: loading=lazy width=716 height=641 }
 
 把输入视为两个a\^n的频率成分，分别求出H(a)即可
 
@@ -974,17 +974,17 @@ $$
 
 单边z变换的时移性质
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022108748.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022108748.png){: loading=lazy width=732 height=614 }
 
 观察特征。不难发现，第一项总是和x\[n-n0]的-n0有一一对应的关系，而对于减的那些，后面的都是加，而且括号里的和z的幂之和都是相同的，比如x\[n-1]，第一项有了z\^(-1)，那括号里就只有z，而x\[-1]由于z的幂是0，所以内部是-1，后面的类似。而加的呢，符合相同的特征，只是后面的都是负的
 
 如果要更加严谨地解释，看这个图就知道了
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022108475.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022108475.png){: loading=lazy width=1295 height=430 }
 
 补的就是从0开始多出来的，然后其实还是套z变换定义公式
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022108948.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022108948.png){: loading=lazy width=777 height=433 }
 
 
 x\[n-1]u\[n]的双边和单边一样，此时u\[n]截断了大于零的部分，而这和x\[n-1]u\[n-1]的双边是不一样的。
@@ -993,18 +993,18 @@ x\[n-1]u\[n-1]和x\[n]u\[n]就差一个z倍，但是x\[n-1]u\[n]相比x\[n]u\[n]
 
 说实话如果要推我建议直接画图，你画图之后看的更明白，对于每一项是什么情况，直接用级数的公式写出来你就知道差了哪些了。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022109461.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022109461.png){: loading=lazy width=729 height=509 }
 
 后面就是分解的事情
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022109358.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022109358.png){: loading=lazy width=654 height=519 }
 
 困难的题目
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022109841.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022109841.png){: loading=lazy width=1312 height=651 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022110165.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022110165.png){: loading=lazy width=1026 height=983 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022110673.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607022110673.png){: loading=lazy width=758 height=957 }
 
 本页总阅读量<span id="busuanzi_page_pv"></span>次

@@ -18,7 +18,7 @@
 
 变化当中有信号，信号当中有信息
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042125697.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042125697.png){: loading=lazy width=798 height=154 }
 
 模拟信号：时间连续，幅值连续
 
@@ -38,9 +38,9 @@
 
 两个频率分别是ω1、ω2的正弦信号求和，仍是周期信号的前提是ω1/ω2是有理数
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042230733.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042230733.png){: loading=lazy width=804 height=720 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042230478.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042230478.png){: loading=lazy width=809 height=531 }
 
 卷积的分配律对应系统的并联，卷积的结合律对应系统的级联。即单位冲激响应为h1(t)和h2(t)的系统并联可以等效为单位冲激响应为h(t)=h1(t)+h2(t)的系统。单位冲激响应为h1(t)和h2(t)的系统级联可以等效为单位冲激响应h(t)=h1(t)$\ast$h2(t)的系统
 
@@ -50,7 +50,7 @@ y\[n]=4x\[n]+2x\[n-3]+x\[n-6]，这是一个差分方程，一个无反馈的差
 
 y\[n]+y\[n-1]=x\[n]是一阶的差分方程，就是看括号里的，用最高的减去最低的，对y和x那边各自做这样一个操作，然后y那边的最大差和x那边的最大差取更大的那个就是这个差分方程的阶数。对于这个差分方程，y那边最大的差别是n-(n-1)=1，x那边是0，因为没有其他的了，所以这是一阶的
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042126248.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042126248.png){: loading=lazy width=456 height=897 }
 
 这三种h\[n]都是低通滤波，它们的时域和频域都是中间高两边低。但这本质上是因为它们的值都是正的，任何时域上偶对称、全正的序列，在频域都是中间高两边低的，并不是因为时域是中间高两边低，所以频域是中间高两边低
 
@@ -76,7 +76,7 @@ h\[n]出现负号就会带来变化率和跳跃，变化的检测，和高通有
 
 卷积核中的负值意味着增大差异，高通，锐化，对比；正值意味着减少差异，低通，模糊，平均。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042127784.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042127784.png){: loading=lazy width=1700 height=459 }
 
 只有对周期实信号x(t)求FS，指数形式得到的幅频特性$|c_k|$才是对称的，满足$c_k$和$c_{-k}$共轭。如果x(t)是复信号，则这两个一般没有这样的关系，一般是不对称的
 
@@ -92,15 +92,15 @@ h\[n]出现负号就会带来变化率和跳跃，变化的检测，和高通有
 
 其实这个从卷积性质是很显然的，因为Y=HX，两个复函数相乘，那模相乘，辐角相加
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042128586.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042128586.png){: loading=lazy width=808 height=564 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042222624.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042222624.png){: loading=lazy width=1291 height=681 }
 
 注意这里直接套对应频率即可，不需要求完整的X(jω)
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042222453.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042222453.png){: loading=lazy width=974 height=538 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042222149.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042222149.png){: loading=lazy width=1325 height=740 }
 
 这里也是，只需要看对应频率的幅值和相位，不需要把整个算出来，因为输入信号的频率是离散的而且很少
 
@@ -108,13 +108,13 @@ h\[n]出现负号就会带来变化率和跳跃，变化的检测，和高通有
 
 对于离散也是类似的，如果给的是H(z)，应该令z=e\^{jω}，然后把你题目里的那个ωc带进去ω。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042223020.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042223020.png){: loading=lazy width=1316 height=176 }
 
 对于这一题，应该判断极点在-0.5，在单位圆以内，所以是稳定系统（输入有界则输出有界）。随后代入z=e\^{jω}，只有单位圆上的才是频率响应，其余的是有个r的，带入之后求ω=3时的H(z)的模长和辐角，给x\[n]弄上就行。
 
 类似地，对于H(s)，当极点在左半平面才是稳定的系统，然后如果要求频率响应或者送入cos(ωct)之后的响应，就是带入s=jω，然后把ωc带进去求模长辐角，就这样。
 
-![Snipaste_2026-07-04_22-23-29.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042223680.png)
+![Snipaste_2026-07-04_22-23-29.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042223680.png){: loading=lazy width=1323 height=644 }
 
 
 ## 采样，DFT，频谱泄露
@@ -123,7 +123,7 @@ h\[n]出现负号就会带来变化率和跳跃，变化的检测，和高通有
 
 工程上采样频率应该是原来频率的10倍以上才行，两倍只是理论上可以还原
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042218355.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042218355.png){: loading=lazy width=1288 height=722 }
 
 在他教的这门课里，Ω=ωT，其中ω是模拟角频率，是CTFT里的频域的变量。Ω是DTFT里的频域的变量。所以直观理解就是在CTFT里的变换，当经过采样，原信号变成离散的之后，DTFT的频域的图实际上变成CTFT里的频域经过缩放得到的样子，有些教材的这两个是反过来的。总之记住数字角频率=模拟角频率×T
 
@@ -137,21 +137,21 @@ k/N里的k是DFS的频率的第k个，X\[k]，N是时域长度或频域长度（
 
 如何用采样理解从CTFT到DTFT
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042218328.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042218328.png){: loading=lazy width=1326 height=646 }
 
 离散对应周期，周期连续信号用FS，非周期连续信号用CTFT，非周期离散信号用DTFT，周期离散信号用DFS，DFT是单周期的DFS。DTFT是CTFT对时域采样的结果，DFS是DTFT频域采样的结果，FS是CTFT频域采样的结果。FFT是DFT/DFS的加速算法。
 
 DTFT对于实数序列x\[n]，频谱的特点是模长偶对称，辐角奇对称
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042220593.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042220593.png){: loading=lazy width=1327 height=800 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042220199.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042220199.png){: loading=lazy width=1236 height=916 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042226868.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042226868.png){: loading=lazy width=1315 height=745 }
 
 可以直接展开成e指数，然后直接套公式就行，要对正变换的原始表达式熟悉。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042227664.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042227664.png){: loading=lazy width=1329 height=685 }
 
 这道题没必要老老实实算，这种表达式全都是可以用e表示的就肯定对应δ
 
@@ -159,14 +159,14 @@ DTFT对于实数序列x\[n]，频谱的特点是模长偶对称，辐角奇对�
 
 ### 频谱泄露，栅栏效应，补零，采样率
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042226566.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042226566.png){: loading=lazy width=1328 height=733 }
 
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042224372.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042224372.png){: loading=lazy width=1327 height=569 }
 
 这个图是频谱泄露的情况。原始信号是一个固定频率的正弦信号，但是经过FFT得到的却是包含了不同频率成分的信号。奈奎斯特采样定理要求采样也是无限长的，但是计算机无法处理无限长数据，所以只能对有限范围内的采样数据进行FFT，这个范围的选取会影响FFT的结果。图中没有选取原始信号的整数个周期，这会导致频谱泄露。因为FFT默认序列是周期延拓的，但如果没有选取整数个周期，导致延拓结果失真，于是原本频谱本来只应该在5Hz处出现峰值，但是现在泄露到了其他频率。而设置阈值的目的是只保留主瓣附近能量集中的点的相位信息，其余的设为0，这样可以减少因频谱泄露带来的影响。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042224209.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042224209.png){: loading=lazy width=1329 height=704 }
 
 可以用时域截取本质上是乘了矩形窗，那对应频谱部分就要卷积，只有当在整数个周期截断的时候，对应频率的FFT才能是其余都是0的，才不会泄露
 
@@ -178,11 +178,11 @@ DTFT对于实数序列x\[n]，频谱的特点是模长偶对称，辐角奇对�
 
 Δf是物理分辨率
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042225737.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042225737.png){: loading=lazy width=1321 height=738 }
 
 下面这题很有意思，如果想到DFT是DTFT采样就容易了，另外有限长序列的z变换直接套公式就行，像是u\[n]这种组合直接用$\dfrac {1-z^{-10}}{1-z^{-1}}$就行
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042227873.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042227873.png){: loading=lazy width=1328 height=293 }
 
 区分采样率，观测时长，补零对DFS的影响
 
@@ -202,7 +202,7 @@ DTFT对于实数序列x\[n]，频谱的特点是模长偶对称，辐角奇对�
 
 一道重要的题目，理解频谱混叠，频谱泄露和补零
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042229710.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042229710.png){: loading=lazy width=1327 height=747 }
 
 第一问，时域是一个窗函数。对应DTFT是有Sa的形状的，这里是DFT，所以是对DTFT进行采样，出来的结果也就是这样有起伏的，加上DTFT是周期的，对称的，所以到后面又翘起来了。
 
@@ -214,11 +214,11 @@ DTFT对于实数序列x\[n]，频谱的特点是模长偶对称，辐角奇对�
 
 第四问相较于第三问，在时域上相当于乘以矩形窗截断。此时只有16个点，至少要32个点才能整个周期采完，所以此时没采完。其实整周期采样和周期延拓是相关的，整周期采样等价于周期延拓之后和无限时间采样的结果一致，不一致的话就不是整周期采样，这里就明显延拓之后会出现一堆0，所以不是整周期采样，于是会出现频谱泄露。频谱泄露表现为不只是那个频率有值，但根本来说，形成的原理仍然是对DTFT的结果进行采样。DTFT的结果，无论是不是整周期采样，也就是这里的c和d，其实都有这种波纹。只是整周期采样的情况下，这种它恰好除了主瓣的峰值之外，其他点都采到了0的那个位置，所以表现为没有频谱泄露，而非整周期采样的情况下，没有这么恰好，所以就出现了其他地方也有的状态。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042229465.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042229465.png){: loading=lazy width=1324 height=700 }
 
 在这里补零可以实现的就是让DFT在DTFT上采样得更加密集而已，不会改变频谱泄露的事实
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042229760.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042229760.png){: loading=lazy width=1327 height=755 }
 
 x1如果你补零，那旁瓣一定会被采出来，不再是这么刚好落在零点的位置导致看起来好像没有泄露。而教材里认为的加窗导致频谱泄露，补零对应栅栏效应其实可能会产生误导，因为本质上就是对DTFT的采样方式不一样而已，波纹一直都存在。
 
@@ -238,11 +238,11 @@ x1如果你补零，那旁瓣一定会被采出来，不再是这么刚好落在
 
 z变换中z\^(-1)其实是δ\[n-1]的z变换，所以z\^(-1)意味着延时，模相同，但是相位会出现群延时。在r不是1的位置上的z\^(-1)就是带衰减因子的延时
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042233770.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042233770.png){: loading=lazy width=1320 height=749 }
 
 Ω=2pi对应ω=2pi/T，因为Ω=ωT，这里Ω是数字角频率，ω是模拟角频率
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042234963.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042234963.png){: loading=lazy width=1324 height=734 }
 
 把原来拉普拉斯变换的s经过非线性变换得到r和辐角的形式，圆环的r对应σ，圆环上的角度对应Ω
 
@@ -252,19 +252,19 @@ $$z=e^{sT}$$
 
 以下条件是在右边序列的前提下成立的。稳定等价于收敛域包含单位圆。右边序列等价于收敛域在最外面极点的外面。在右边序列的前提下，满足极点个数大于零点才是因果序列。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042234325.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042234325.png){: loading=lazy width=1284 height=488 }
 
 临界稳定仍然是不稳定
 
 BIBO是有界输入则有界输出的意思
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042234331.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042234331.png){: loading=lazy width=1228 height=600 }
 
 ROC是region of convergence，收敛域。
 
 序列从长度可以分为有限长和无限长，无限长的又可以细分左边序列和右边序列和双边序列。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042235279.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042235279.png){: loading=lazy width=1324 height=732 }
 
 主要就是看发散不发散。你看如果含z\^(1)的话，也就是有x\[-1]项，无穷就不收敛。如果含z\^(-1)的话，0就不收敛。总之收敛域总是一个圆，看的是z的范围，反正就无穷级数那块的东西。
 
@@ -272,15 +272,15 @@ ROC是region of convergence，收敛域。
 
 这题要会做
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042235640.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042235640.png){: loading=lazy width=1328 height=674 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042235974.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042235974.png){: loading=lazy width=1328 height=751 }
 
 因果系统表现为，时域h\[n]在负的地方全是0，频域H(z)的分母的多项式次数大于等于分子的次数且ROC在最外面极点的外面（保证时域右边序列）。其实很好理解，就是那个差分方程的y部分至少要和x的相当或者超前。这样才是y\[n]由过去的x来决定，不能由未来的x来决定。
 
 零点虽然不影响收敛域，但是零点是有用的，因为零点附近的肯定是比较小的值，所以对相应的频率有抑制作用
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042235949.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042235949.png){: loading=lazy width=1321 height=718 }
 
 这个怎么来的很好理解啊，就是复数运算取模的时候就相当于每一项取模再各自算
 
@@ -288,15 +288,15 @@ ROC是region of convergence，收敛域。
 
 靠近零点的位置幅值就小，靠近极点就大，你就看单位圆上Ω变化时靠近远离哪个就行
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042236550.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042236550.png){: loading=lazy width=599 height=214 }
 
 全通滤波器用来调相位
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042236558.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042236558.png){: loading=lazy width=1320 height=666 }
 
 关于因果系统的某些模糊和约定的东西
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042236200.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042236200.png){: loading=lazy width=1328 height=726 }
 
 ## FIR和IIR滤波器
 
@@ -310,7 +310,7 @@ FIR滤波器冲激响应有限，线性相位，无反馈，稳定，阶数相�
 
 IIR滤波器冲激响应无限，非线性相位，有反馈，可能不稳定，阶数相同时过渡带比FIR陡峭
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042238939.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042238939.png){: loading=lazy width=1015 height=444 }
 
 FIR没有非零极点，不是无极点
 
@@ -326,7 +326,7 @@ IIR用很少的点可以实现比较好的幅频响应，但是它的相频响�
 
 对低通滤波器进行变量代换即可得到高通，组合再得到带通，带阻
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042245736.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042245736.png){: loading=lazy width=811 height=444 }
 
 参数有Ωp，Ωs，p是pass，通带边缘的那个频率，s是stop，阻带边缘的那个频率。参数还有αp，αs。αp是通带最大衰减，就是通带范围内信号被允许衰减的最大值。αs是阻带最小衰减，指的是阻带范围内对不需要信号的最小衰减量。这个衰减量都是跟最大的|H|去比。αp比如-3dB，αs比如-20dB
 
@@ -338,7 +338,7 @@ IIR用很少的点可以实现比较好的幅频响应，但是它的相频响�
 
 注意如果是有个陷波但是有一侧（比如频率高的那一侧）并没有回到1，这个不能称为带阻滤波器，而是低通滤波器。带阻滤波器需要两边增益仍然相同。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042248765.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042248765.png){: loading=lazy width=797 height=590 }
 
 ### IIR
 
@@ -346,7 +346,7 @@ IIR用很少的点可以实现比较好的幅频响应，但是它的相频响�
 
 模拟滤波器分四类
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042242213.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042242213.png){: loading=lazy width=1251 height=708 }
 
 现实应用是一个trade-off的过程，巴特沃斯低通滤波器它通带阻带平滑，但是过渡带比较长。切比雪夫低通滤波器有一型和二型，一型是通带有波浪阻带没有，二型是阻带有波浪通带没有。椭圆低通滤波器通带和阻带都有波浪。有波浪意味着对不同频率进行了不同比例的放缩，这是让人不喜欢的，不过它们的优点是过渡带窄下降快，椭圆下降是最快的。这三个都是IIR滤波器，模拟滤波器。
 
@@ -360,9 +360,9 @@ IIR用很少的点可以实现比较好的幅频响应，但是它的相频响�
 
 双线性变换法就是用arctan，把原本H(jω)延伸到无穷才下降到0的映射到在pi那里就降为0了，避免了混叠，类比sigmoid，反正仍然是变量代换，把s平面每个点映射到了z的圆里面。这会导致比如原来截止频率为5Hz，后面就变得更小了，毕竟无穷远的频率都被压缩回来了，arctan是单调的
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042240713.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042240713.png){: loading=lazy width=1036 height=455 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042241746.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042241746.png){: loading=lazy width=1251 height=705 }
 
 极点是Y带来的，零点是X带来的。极点在单位圆以内才能保证稳定（H(z)）。ROC在最外面极点的外面且极点数量大于（或等于）零点数量才能保证因果。为什么保证因果？因果的本质是时间上最远的那个y的下标大于等于时间上最远的那个x的下标，比如y\[n]=x\[n-1]。而我们知道δ\[n-1]对应z\^{-1}，下标越大，z的次数就越高（比如z\^0次数高于z\^(-1)），于是你分子分母同乘了若干z使得没有z\^(-1)的时候，这个方程的阶数也就越高。那么阶数越高，零点的个数也就越多。极点是分母的零点啊。那分母零点个数不小于分子零点个数，也就是极点不少于零点个数，才能保证因果。不过这个不是充要条件，而是你一开始已经打算设计因果系统，那么这个是一定要满足的，但真正保证它是因果的是收敛域。
 
@@ -385,9 +385,9 @@ FIR就简单了，相当于直接设计h\[n]
 
 对于线性相位FIR（h\[n]偶对称），N点序列h\[n]有N-1个零点，共轭对称且与单位圆成镜像对称
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042243593.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042243593.png){: loading=lazy width=1251 height=703 }
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042244211.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042244211.png){: loading=lazy width=1250 height=689 }
 
 | 长度     | 对称类型     | 系数示例                    | 对称轴位置           | 相位类型             |
 | :----- | :------- | :---------------------- | :-------------- | :--------------- |
@@ -397,7 +397,7 @@ FIR就简单了，相当于直接设计h\[n]
 | **奇数** | **奇对称**  | `[1, 2, 0, -2, -1]`     | 在中间的 `0` 上      | **线性相位**（有90°相移） |
 | **任意** | **都不满足** | `[1, 2, 3, 4, 5, 6]`    | 无               | **非线性相位** ❌      |
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042239097.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042239097.png){: loading=lazy width=1328 height=727 }
 
 | 类型    | 对称性                     | 长度 $N$ | 相位表达式                                              | 致命约束（零点位置）                             | 典型应用                        |
 | :---- | :---------------------- | :----- | :------------------------------------------------- | :------------------------------------- | :-------------------------- |
@@ -406,7 +406,7 @@ FIR就简单了，相当于直接设计h\[n]
 | III 型 | 奇对称<br>$h(n)=-h(N-1-n)$ | 奇数     | $\phi(\omega) = -\alpha \omega - \frac{\pi}{2}$    | 在 $\omega=0$ 和 $\omega=\pi$ 处幅频响应必为 0。 | 仅适合做希尔伯特变换器或微分器，不能做普通选频滤波器。 |
 | IV 型  | 奇对称                     | 偶数     | $\phi(\omega) = -\alpha \omega - \frac{\pi}{2}$    | 仅在 $\omega=0$ 处幅频响应必为 0。               | 适合做微分器和宽带希尔伯特变换，但不适合低通。     |
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042240046.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042240046.png){: loading=lazy width=1058 height=312 }
 
 比较五点的窗和十点的窗做卷积的效果。五点的窗==延时==更少，十点的窗延时更大。而且五点的窗对应频域主瓣更宽，十点的窗主瓣更窄，
 
@@ -418,11 +418,11 @@ FIR就简单了，相当于直接设计h\[n]
 
 ### 题目
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042246765.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042246765.png){: loading=lazy width=811 height=366 }
 
 这道题要从阻带衰减的角度去考虑，而不是从能不能滤掉50Hz来考虑。要比较三角窗和矩形窗的阻带衰减然后再来做选择
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042247675.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042247675.png){: loading=lazy width=769 height=372 }
 
 首先问你怎么设计低通滤波器。逻辑是首先一个理想的就是一个方形，对应着频域是Sa，但Sa是无限的，所以需要频域乘以矩形窗截断，于是在时域相当于卷积一个Sa，导致不是垂直的方形，而是有波纹出现，有过渡带出现。
 
@@ -430,7 +430,7 @@ FIR就简单了，相当于直接设计h\[n]
 
 而IIR滤波器的Ωc设计很复杂，不要求掌握。
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042247175.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042247175.png){: loading=lazy width=796 height=418 }
 
 这一题，当N增大，时移会增加，整体往后移动了。然后呢其他没有特殊得分点。总结FIR滤波器窗函数N的影响
 
@@ -454,11 +454,11 @@ FIR就简单了，相当于直接设计h\[n]
 
 如果有系统框图，先把H写出来，可以用H1，H2这样组合来写
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042247235.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042247235.png){: loading=lazy width=808 height=299 }
 
 这个注意经过处理，100Hz那个跑到最后面了，因为它N最大，延时最大
 
-![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042248101.png)
+![image.png](https://skyeyesandox-1374084537.cos.ap-shanghai.myqcloud.com/202607042248101.png){: loading=lazy width=736 height=231 }
 
 另外可以观察到其实处理之后包络是这种鼓包，是因为窗函数是一个平均的移动，会带来这种现象。
 
