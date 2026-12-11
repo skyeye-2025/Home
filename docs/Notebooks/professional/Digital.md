@@ -967,4 +967,4 @@ I板在奇校验模式，它的YOD输出作为控制II板属性的信号。如�
 
 我觉得熟悉常见真值表比较重要，还有就是连接了。
 
-本页总阅读量<span id="busuanzi_page_pv"></span>次
+本页总阅读量<span id="vercount_value_page_pv"></span>次

@@ -775,4 +775,4 @@ I2=βI1+IA
 
 之后就直接用U2-hat ×IRL表示出功率，是一个二次函数，直接求极值。
 
-本页总阅读量<span id="busuanzi_page_pv"></span>次
+本页总阅读量<span id="vercount_value_page_pv"></span>次
