@@ -153,9 +153,8 @@ markdown_extensions: #详见https://squidfunk.github.io/mkdocs-material/setup/ex
 
 extra_javascript:
   - javascripts/typewriter.js
-  # - javascripts/busuanzi.min.js
   - https://unpkg.com/mathjax@3.2.2/es5/tex-mml-chtml.js
-  - https://cdn.busuanzi.cc/busuanzi/3.6.9/busuanzi.min.js
+  # 访问统计已改用 Vercount，通过 overrides/main.html 以 async 方式注入
 
 extra_css:
   - stylesheets/extra.css

@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{#
+  统计脚本异步加载，避免阻塞解析与 DOMContentLoaded。
+  Vercount 兼容不蒜子的 busuanzi_value_* 标签，页面中无需改动。
+#}
+{% block scripts %}
+  {{ super() }}
+  <script async src="https://events.vercount.one/js"></script>
+{% endblock %}
